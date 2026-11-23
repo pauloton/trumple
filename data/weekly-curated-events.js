@@ -6,6 +6,22 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // Reviewed November 23: Reuters reports the November 22 dinner and Trump's remarks.
+  // Distinct from the May 2025 dinner: his China rationale at the third gala, with the token below $1.
+  card("2026-11-22", "meme-coin-dinner-patriotic-china-rationale", "Gives his meme coin a patriotic sales pitch",
+    "At a dinner for his top meme-coin holders, he said his support for crypto was for the United States, invoking China while his token traded below $1.", 4, "Self-promotion",
+    "Reuters via StreetInsider", "https://new.streetinsider.com/Reuters/Trump%2Bto%2Bwelcome%2Binvestors%2Bat%2Bgala%2Bfor%2Bhis%2Bplunging%2Bmeme%2Bcoin/27383085.html"),
+  // Reviewed November 22: November 21 Fox interview and two distinct March 26 Cabinet remarks.
+  // The Independent dates the interview to Saturday morning; Reuters dates the Cabinet meeting.
+  card("2026-11-21", "fbi-hack-personal-upside", "Finds a personal upside to an FBI hack",
+    "Asked about a reported FBI hack, he found a personal upside: perhaps it would vindicate his claims about Russia, Ukraine and voter fraud.", 4, "Grievance",
+    "The Independent", "https://www.the-independent.com/news/world/americas/us-politics/trump-fbi-hack-fox-news-b3089188.html"),
+  card("2026-03-26", "cabinet-sharpie-pen-demonstration", "Gives Cabinet a lengthy lesson in Sharpies",
+    "During a Cabinet meeting, he held up his Sharpie and spent several minutes explaining why it beat what he said were $1,000 government pens.", 4, "Off-script",
+    "Reuters via Investing.com", "https://www.investing.com/news/politics-news/factboxtrump-weaves-from-sharpies-to-bessents-glasses-in-cabinet-meeting-4583661"),
+  card("2026-03-26", "venezuela-presidential-run-delcy-joke", "Eyes Venezuela for his next presidential run",
+    "He joked about running against Delcy Rodriguez after leaving the White House, citing his own popularity in Venezuela as a useful qualification.", 4, "Vanity",
+    "Reuters via Investing.com", "https://www.investing.com/news/politics-news/factboxtrump-weaves-from-sharpies-to-bessents-glasses-in-cabinet-meeting-4583661"),
   // Reviewed November 21: two distinct November 20 briefing remarks and an August 19 gap.
   // Dates confirmed by AFP/AP reporting of the events, rather than later publication dates.
   card("2026-11-20", "miller-presidential-audition-vance-rubio", "Gives Miller a 2028 audition in front of Vance",
