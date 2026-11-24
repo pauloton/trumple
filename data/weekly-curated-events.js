@@ -6,6 +6,13 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // Reviewed November 24. Reporting explicitly dates both posts to November 23.
+  card("2026-11-23", "huang-comeback-red-bra-butler-meme", "Welcomes Huang back with a bra-waving meme",
+    "He marked Huang's Nvidia comeback by sharing a remake of his Butler rally photo, with Huang in his place raising a red bra.", 4, "Spectacle",
+    "Lead Stories", "https://leadstories.com/hoax-alert/2026/11/fact-check-donald-trump-did-post-meme-jensen-huang-holding-red-bra-like-failed-butler-aassination-photoattention-required-cloudflare-1.html"),
+  card("2026-11-23", "china-tribute-maddow-soundalike-video", "Reposts a Maddow soundalike praising him",
+    "His China fan reel used an apparent AI voiceover.", 4, "Vanity",
+    "The Daily Beast", "https://www.thedailybeast.com/trump-80-self-soothes-with-unhinged-630am-video-that-sounds-like-rachel-maddow"),
   // Reviewed November 23: Reuters reports the November 22 dinner and Trump's remarks.
   // Distinct from the May 2025 dinner: his China rationale at the third gala, with the token below $1.
   card("2026-11-22", "meme-coin-dinner-patriotic-china-rationale", "Gives his meme coin a patriotic sales pitch",
