@@ -14490,5 +14490,19 @@ export const PRESIDENTIAL_EVENTS = [
       }
     ],
     "status": "approved"
+  },
+  {
+    "id": "fr-2026-24114",
+    "date": "2026-11-25",
+    "title": "Orders protections for Executive's Privileges",
+    "hint": "The presidential record calls it \"Protecting the Executive's Privileges and Enhancing Efficiencies in Federal Contracting.\" The paperwork arrived with consequences.",
+    "significance": 3,
+    "sources": [
+      {
+        "name": "Federal Register",
+        "url": "https://www.federalregister.gov/documents/2026/11/25/2026-24114/protecting-the-executives-privileges-and-enhancing-efficiencies-in-federal-contracting"
+      }
+    ],
+    "status": "approved"
   }
 ];
