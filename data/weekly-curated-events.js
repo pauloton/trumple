@@ -6,6 +6,21 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // Reviewed November 25: two November 24 remarks, a missed November 21 post and one historical gap.
+  // Turkey date confirmed by https://www.whitehouse.gov/thanksgiving/ (the transcript metadata says November 23).
+  // Historical remarks also checked against https://www.govinfo.gov/content/pkg/DCPD-202501101/pdf/DCPD-202501101.pdf
+  card("2026-11-24", "turkey-pardon-ballroom-military-complex", "Books next year's turkeys into his ballroom",
+    "At the turkey pardon, he promoted his ballroom as next year's venue, calling it a military complex and the strongest building ever built in the country.", 4, "Vanity",
+    "Roll Call Factba.se", "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-national-thanksgiving-turkey-pardon-november-24-2026/"),
+  card("2026-11-24", "huang-pardon-option-before-congress", "Keeps a pardon handy for Huang, just in case",
+    "Asked about pardoning Huang, he kept the option open while saying it probably wasn't needed, and urged the Nvidia boss not to plead the Fifth before Congress.", 4, "Off-script",
+    "CNN via ABC17", "https://abc17news.com/politics/national-politics/cnn-us-politics/2026/11/24/trump-says-pardon-for-jensen-huang-is-always-an-option-but-likely-wont-be-needed/"),
+  card("2026-11-21", "el-sayed-gold-trumpcare-repost", "Shares Medicare for All with his name in gold",
+    "He reposted El-Sayed's universal-healthcare pitch, complete with a gold TrumpCare card carrying his name and signature.", 4, "Vanity",
+    "The Mirror US via AOL", "https://www.aol.com/articles/trump-shares-el-sayeds-lifelong-225656000.html"),
+  card("2025-11-06", "staff-weight-loss-drug-public-quiz", "Gives staff a public weight-loss-drug quiz",
+    "He interrupted a drug-price announcement to ask Lutnick about weight-loss medication, then volunteered his own claims about which other aides used it.", 4, "Off-script",
+    "Associated Press via CityNews", "https://halifax.citynews.ca/2025/11/06/the-latest-trump-unveils-deal-to-lower-costs-on-obesity-drugs/"),
   // Reviewed November 24. Reporting explicitly dates both posts to November 23.
   card("2026-11-23", "huang-comeback-red-bra-butler-meme", "Welcomes Huang back with a bra-waving meme",
     "He marked Huang's Nvidia comeback by sharing a remake of his Butler rally photo, with Huang in his place raising a red bra.", 4, "Spectacle",
