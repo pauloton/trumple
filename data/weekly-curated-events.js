@@ -6,6 +6,18 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // Reviewed November 26: one missed recent post and two historical gaps.
+  // May 19 remarks also checked against https://www.govinfo.gov/content/pkg/DCPD-202500615/pdf/DCPD-202500615.pdf
+  // March 13 is the interview airdate, not the date the shoes were bought.
+  card("2026-11-23", "iowa-governor-elect-preemptive-blame", "Assigns Iowa's next governor the blame in advance",
+    "He made an Army blast subject to court and Rob Sand approval, then said the governor-elect would get the blame for deaths or destruction if either refused.", 4, "Grievance",
+    "TIME", "https://time.com/article/2026/11/23/iowa-lead-azide-detonation-environment-controversy-doj-us-army/"),
+  card("2025-05-19", "biden-cancer-stage-nine-confusion", "Invents 'stage 9' while questioning Biden's care",
+    "He questioned when Biden's cancer was detected while calling it stage 9, mixing up the cancer stage with Biden's Gleason score.", 4, "Off-script",
+    "FactCheck.org", "https://www.factcheck.org/2025/05/trump-allies-spread-unfounded-claims-about-bidens-cancer-diagnosis/"),
+  card("2026-03-13", "cabinet-shoe-shopping-radio-explanation", "Defends his Cabinet shoe-shopping habit",
+    "On Fox Radio, he said buying colleagues dress shoes was his idea of fun and explained that he didn't want Cabinet members turning up in sneakers.", 4, "Off-script",
+    "CNN via KTVZ", "https://ktvz.com/politics/cnn-us-politics/2026/03/13/trump-details-his-shoe-philosophy-i-have-fun-with-it/"),
   // Reviewed November 25: two November 24 remarks, a missed November 21 post and one historical gap.
   // Turkey date confirmed by https://www.whitehouse.gov/thanksgiving/ (the transcript metadata says November 23).
   // Historical remarks also checked against https://www.govinfo.gov/content/pkg/DCPD-202501101/pdf/DCPD-202501101.pdf
