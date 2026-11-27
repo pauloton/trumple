@@ -6,6 +6,24 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // Reviewed November 27: four distinct Thanksgiving episodes and one 2025 gap.
+  // The troop-call transcript confirms November 26; some reporting appeared after midnight Eastern.
+  // Pilot exchange at 42:01-43:26; 2025 golf exchange at 39:54-41:11 in the linked transcript.
+  card("2026-11-26", "thanksgiving-gdp-revision-investigation", "Finds better GDP numbers suspiciously late",
+    "He demanded a probe of his own Commerce Department after GDP growth was revised upward, calling the pre-election estimate fake without offering evidence.", 4, "Grievance",
+    "Associated Press", "https://apnews.com/article/trump-gdp-economy-midterms-4fd800b44005ae11f950f96ff62f876e"),
+  card("2026-11-26", "thanksgiving-marine-easily-replaced", "Thanks a Marine, mentions his replaceability",
+    "On his Thanksgiving troop call, he praised recruitment, then told Lt. Col. Matthew Andrews he could be replaced very easily if he left.", 4, "Off-script",
+    "Mediaite", "https://www.mediaite.com/politics/trump/trump-awkwardly-tells-u-s-service-member-were-gonna-replace-you-very-easily/"),
+  card("2026-11-26", "thanksgiving-gratitude-stock-market-answer", "Makes his gratitude answer a stock-market report",
+    "Asked by a Marine what he was personally thankful for, he talked up stock-market records and moved on to his veto power and dealings with Democrats.", 4, "Vanity",
+    "Mediaite", "https://www.mediaite.com/politics/trump/trump-tells-deployed-marine-hes-thankful-for-the-highest-stock-markets/"),
+  card("2026-11-26", "airman-penthouse-melania-career-comparison", "Pitches his penthouse life to a deployed pilot",
+    "He asked an Air Force pilot to compare flying with his old penthouse life alongside Melania, then warned him to be careful with the answer.", 4, "Off-script",
+    "The Singju Post, full call transcript", "https://singjupost.com/trumps-thanksgiving-2026-call-with-u-s-troops-full-transcript/"),
+  card("2025-11-27", "thanksgiving-golf-wins-legitimacy-defense", "Assures the troops his golf wins are legitimate",
+    "Asked about his handicap on a Thanksgiving troop call, he claimed 38 club championships, stressed their legitimacy and returned to criticizing Biden's golf.", 4, "Vanity",
+    "Roll Call Factba.se", "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-thanksgiving-videoconference-servicemembers-november-27-2025/"),
   // Reviewed November 26: one missed recent post and two historical gaps.
   // May 19 remarks also checked against https://www.govinfo.gov/content/pkg/DCPD-202500615/pdf/DCPD-202500615.pdf
   // March 13 is the interview airdate, not the date the shoes were bought.
