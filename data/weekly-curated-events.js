@@ -6,6 +6,15 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // Reviewed November 28: two missed stories from the preceding seven days.
+  // NATO post timestamp: https://supertrumptracker.com/day/2026-11-26 (9:19 AM Eastern).
+  // The Fox interview aired November 21; the Indian Express report appeared November 22.
+  card("2026-11-26", "nato-joint-statement-ukraine-edit", "Gives a joint NATO statement his own edit",
+    "He reposted a statement agreed with Rutte, adding Ukraine to a warning aimed at Russia while keeping the joint-statement label.", 4, "Off-script",
+    "Meduza, reporting Politico", "https://meduza.io/en/news/2026/11/27/trump-unilaterally-changes-joint-statement-with-nato-chief-adding-warning-for-ukraine-not-to-escalate-war-politico-reports"),
+  card("2026-11-21", "leavitt-baby-more-than-him", "Objects to coming second to Leavitt's baby",
+    "On Fox, he praised his former press secretary, then jokingly complained that she loved her baby more than him.", 4, "Vanity",
+    "The Indian Express", "https://indianexpress.com/article/world/us-news/donald-trump-karoline-leavitt-press-secretary-white-house-10973202/"),
   // Reviewed November 27: four distinct Thanksgiving episodes and one 2025 gap.
   // The troop-call transcript confirms November 26; some reporting appeared after midnight Eastern.
   // Pilot exchange at 42:01-43:26; 2025 golf exchange at 39:54-41:11 in the linked transcript.
