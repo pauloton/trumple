@@ -6,6 +6,20 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // Reviewed November 29: two November 28 posts and one August 15, 2025 interview.
+  // November posts checked against original archived text and these reports:
+  // https://www.thedailybeast.com/obsessive-trump-launches-deranged-attack-on-judge-in-east-potomac-golf-course-feud
+  // https://www.thedailybeast.com/confused-trump-tells-fox-host-shannon-bream-the-sec-is-watching-her-use-of-super-intelligence
+  // Reuters published after midnight; the Hannity interview aired August 15.
+  card("2026-11-28", "golf-course-flood-divine-intervention", "Enlists God in his golf-course dispute",
+    "Posting about storm damage at East Potomac, he suggested God had noticed the judge blocking his golf makeover and intervened.", 4, "Grievance",
+    "Trump Truth Social post, archived by SuperTrumpTracker", "https://supertrumptracker.com/post/117694516326406752"),
+  card("2026-11-28", "bream-sec-super-intelligence-vocabulary", "Assigns the SEC to police Fox's AI vocabulary",
+    "He scolded Shannon Bream for saying artificial intelligence and promised the SEC chairman would make his preferred term, super intelligence, mandatory.", 4, "Off-script",
+    "Trump Truth Social post, archived by SuperTrumpTracker", "https://supertrumptracker.com/post/117695616171059915"),
+  card("2025-08-15", "putin-mail-voting-election-expert", "Cites Putin as his American election expert",
+    "After their Alaska summit, he cited Putin to back his false claims about the 2020 election and praised his verdict on mail-in voting.", 4, "Election denial",
+    "Reuters via MarketScreener", "https://www.marketscreener.com/news/trump-says-putin-agrees-with-him-us-should-not-have-mail-in-voting-ce7c51dfd98ff426"),
   // Reviewed November 28: two missed stories from the preceding seven days.
   // NATO post timestamp: https://supertrumptracker.com/day/2026-11-26 (9:19 AM Eastern).
   // The Fox interview aired November 21; the Indian Express report appeared November 22.
