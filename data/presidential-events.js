@@ -14504,5 +14504,19 @@ export const PRESIDENTIAL_EVENTS = [
       }
     ],
     "status": "approved"
+  },
+  {
+    "id": "fr-2026-24236",
+    "date": "2026-11-27",
+    "title": "Signs off on Expeditious Enforcement of Capital",
+    "hint": "The Federal Register made it official: \"Expeditious Enforcement of Capital Sentences and the Pursuit of Justice for Victims of Heinous Crimes.\" The fine print joined the plot.",
+    "significance": 4,
+    "sources": [
+      {
+        "name": "Federal Register",
+        "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24236/expeditious-enforcement-of-capital-sentences-and-the-pursuit-of-justice-for-victims-of-heinous"
+      }
+    ],
+    "status": "approved"
   }
 ];
