@@ -6,6 +6,17 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // Reviewed November 30: a missed November 23 interview and a May 12, 2025 speech.
+  // CNBC dates the interview; the official May 12 transcript gives the anecdote on page 5.
+  // Corroborating reporting:
+  // https://www.theatlantic.com/ideas/2026/11/trump-huang-national-security-risk/689547/
+  // https://www.independent.co.uk/tv/news/trump-ozempic-friend-fat-drug-b2749470.html
+  card("2026-11-23", "huang-huawei-imagined-job-offer", "Gives Huang an imaginary job offer from China",
+    "He defended Huang's Nvidia return by imagining China hiring him to run Huawei, invoking his ancestry, then admitting no one had suggested an offer.", 4, "Off-script",
+    "CNBC interview transcript", "https://pressroom.versantmedia.com/cnbc/press-releases/cnbc-transcript-president-donald-trump-speaks-cnbcs-eamon-javers-and-squawk"),
+  card("2025-05-12", "drug-pricing-friend-prescription-roast", "Turns a friend's prescription into a roast",
+    "At a drug-pricing event, he recounted a friend's weight-loss treatment, called him neurotic and joked that the medication wasn't working.", 4, "Off-script",
+    "Government Publishing Office, May 12 remarks", "https://www.govinfo.gov/content/pkg/DCPD-202500590/pdf/DCPD-202500590.pdf"),
   // Reviewed November 29: two November 28 posts and one August 15, 2025 interview.
   // November posts checked against original archived text and these reports:
   // https://www.thedailybeast.com/obsessive-trump-launches-deranged-attack-on-judge-in-east-potomac-golf-course-feud
