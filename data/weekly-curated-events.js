@@ -6,6 +6,17 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // Reviewed December 1: two historical gaps, outside the November 29-December 5 Sunday window.
+  // November 22 is the original post date; the November 29 reaction-video repost is the same story.
+  // Corroboration: https://www.thedailybeast.com/trump-80-spirals-in-erratic-truth-social-spree
+  // February 24 exchange confirmed on page 12 of the official transcript:
+  // https://www.govinfo.gov/content/pkg/DCPD-202500298/pdf/DCPD-202500298.pdf
+  card("2026-11-22", "turnbow-fictional-bible-prayer-mandates", "Promotes a Bible mandate that doesn't exist",
+    "He shared a pastor's glowing account of orders requiring a Bible in every home and weekly prayer for Christians. Neither mandate existed.", 4, "Off-script",
+    "Trump’s Truth, archived November 22 post", "https://www.trumpstruth.org/statuses/43697"),
+  card("2025-02-24", "macron-ukraine-aid-fact-check-dismissal", "Shrugs off Macron's on-the-spot fact-check",
+    "He claimed Europe would get its Ukraine aid back. When Macron corrected him in the Oval Office, he replied, 'If you believe that, it's okay with me.'", 4, "Off-script",
+    "ABC News", "https://abcnews.com/International/macron-warns-trump-careful-ukraine-fact-checks-white/story?id=119157061"),
   // Reviewed November 30: a missed November 23 interview and a May 12, 2025 speech.
   // CNBC dates the interview; the official May 12 transcript gives the anecdote on page 5.
   // Corroborating reporting:
