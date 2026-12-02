@@ -6,6 +6,21 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // Reviewed December 2: four distinct December 1 episodes during the Aliyev visit.
+  // Event date corroborated by https://president.az/en/articles/view/74889
+  // Carpet presentation also reported at https://www.trend.az/azerbaijan/4252895.html
+  card("2026-12-01", "portrait-carpet-masterpiece", "Finds his own face a masterpiece in carpet form",
+    "Aliyev gave him a carpet woven with his portrait. He called it a magnificent masterpiece, asked whether he could walk on it and settled on hanging it.", 4, "Vanity",
+    "The Washington Sun", "https://www.washingtonsun.com/whitehouse/azerbaijani-president-gives-trump-massive-rug-face"),
+  card("2026-12-01", "trump-route-name-over-funding", "Answers a road-funding question with his name",
+    "Asked when the Trump Route would be built and who would pay, he said he didn't know; having his name on it was all he cared about.", 4, "Vanity",
+    "Mediaite", "https://www.mediaite.com/media/news/trump-brags-about-a-road-which-crosses-into-russia-being-renamed-in-his-honor-they-named-it-after-trump-thats-all-i-care-about/"),
+  card("2026-12-01", "huang-reinstatement-market-rescue-boast", "Gives himself credit for saving the stock market",
+    "Asked about Huang's return to Nvidia, he claimed his own intervention had stopped a market collapse, extending the credit well beyond one company's shares.", 4, "Vanity",
+    "Mediaite", "https://www.mediaite.com/politics/trump-straight-up-boasts-he-stopped-a-market-collapse-by-pushing-to-get-jensen-huang-back-at-nvidia/"),
+  card("2026-12-01", "pillay-nobel-name-recognition-snipe", "Reviews the Nobel winner by name recognition",
+    "Beside Aliyev, he closed his peace-deal boasting by dismissing Nobel winner Navi Pillay as a woman nobody had heard of.", 4, "Grievance",
+    "Mediaite", "https://www.mediaite.com/media/news/trump-closes-bilateral-presser-with-snipe-at-nobel-peace-prize-winner-a-woman-that-nobodys-ever-heard-of-before/"),
   // Reviewed December 1: two historical gaps, outside the November 29-December 5 Sunday window.
   // November 22 is the original post date; the November 29 reaction-video repost is the same story.
   // Corroboration: https://www.thedailybeast.com/trump-80-spirals-in-erratic-truth-social-spree
