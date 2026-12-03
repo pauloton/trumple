@@ -14518,5 +14518,61 @@ export const PRESIDENTIAL_EVENTS = [
       }
     ],
     "status": "approved"
+  },
+  {
+    "id": "fr-2026-24498",
+    "date": "2026-12-02",
+    "title": "Signs off on Efforts of Foreign Governments",
+    "hint": "The presidential record calls it \"Presidential Determination With Respect to the Efforts of Foreign Governments Regarding Trafficking.\" The paperwork arrived with consequences.",
+    "significance": 3,
+    "sources": [
+      {
+        "name": "Federal Register",
+        "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24498/presidential-determination-with-respect-to-the-efforts-of-foreign-governments-regarding-trafficking"
+      }
+    ],
+    "status": "approved"
+  },
+  {
+    "id": "fr-2026-24499",
+    "date": "2026-12-02",
+    "title": "Signs off on Eligibility of the Syrian Arab",
+    "hint": "Official paperwork followed under \"Presidential Determination on Eligibility of the Syrian Arab Republic To Receive Defense Articles.\" Yes, it came with a presidential seal.",
+    "significance": 3,
+    "sources": [
+      {
+        "name": "Federal Register",
+        "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24499/presidential-determination-on-eligibility-of-the-syrian-arab-republic-to-receive-defense-articles"
+      }
+    ],
+    "status": "approved"
+  },
+  {
+    "id": "fr-2026-24614",
+    "date": "2026-12-03",
+    "title": "Keeps the Serious Human Rights Abuse",
+    "hint": "The Federal Register made it official: \"Continuation of the National Emergency With Respect to Serious Human Rights Abuse and Corruption.\" The fine print joined the plot.",
+    "significance": 4,
+    "sources": [
+      {
+        "name": "Federal Register",
+        "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24614/continuation-of-the-national-emergency-with-respect-to-serious-human-rights-abuse-and-corruption"
+      }
+    ],
+    "status": "approved"
+  },
+  {
+    "id": "fr-2026-24615",
+    "date": "2026-12-03",
+    "title": "Keeps the Global Illicit Drug Trade emergency",
+    "hint": "The presidential record calls it \"Continuation of the National Emergency With Respect to the Global Illicit Drug Trade.\" The paperwork arrived with consequences.",
+    "significance": 4,
+    "sources": [
+      {
+        "name": "Federal Register",
+        "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24615/continuation-of-the-national-emergency-with-respect-to-the-global-illicit-drug-trade"
+      }
+    ],
+    "status": "approved"
   }
 ];
