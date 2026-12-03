@@ -6,6 +6,22 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // Reviewed December 3: three December 2 episodes and a July 28, 2025 gap.
+  // Museum exchange corroborated by the December 2 tour transcript:
+  // https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-peoples-house-museum-tour-white-house-replica-december-2-2026/
+  // China claim also preserved at https://supertrumptracker.com/post/117718388201619979
+  card("2026-12-02", "john-wayne-airport-federal-threat", "Threatens federal action over an airport name",
+    "Orange County voted to drop John Wayne's name from its airport. He promised the federal government would act, leaving the actual plan unspecified.", 4, "Grievance",
+    "USA TODAY, via AOL", "https://www.aol.com/articles/trump-threatens-action-over-john-174633000.html"),
+  card("2026-12-02", "china-four-trillion-military-claim", "Finds $4 trillion in China's military budget",
+    "Urging Congress to approve $1.5 trillion for the military, he claimed China spends over $4 trillion, far above its published budget and outside estimates.", 4, "Off-script",
+    "Washington Examiner", "https://www.washingtonexaminer.com/policy/defense/4820655/trump-china-military-spending-package/"),
+  card("2026-12-02", "museum-oval-office-real-gold-budget", "Prices a museum's gold upgrade at $12 million",
+    "Touring the replica Oval Office, he floated $10 million to $12 million for real gold. The museum chief reminded him that wasn't in the budget.", 4, "Vanity",
+    "Forbes", "https://www.forbes.com/sites/saradorn/2026/12/02/trump-suggests-oval-office-gold-additions-cost-more-than-10-million/"),
+  card("2025-07-28", "starmer-khan-friend-insult", "Insults Starmer's friend with Starmer beside him",
+    "Asked about visiting London, he called mayor Sadiq Khan nasty. Starmer replied, 'He's a friend of mine,' and Trump repeated his verdict.", 4, "Off-script",
+    "Sky News", "https://news.sky.com/story/trump-reignites-row-with-nasty-sadiq-khan-as-starmer-responds-13403126"),
   // Reviewed December 2: four distinct December 1 episodes during the Aliyev visit.
   // Event date corroborated by https://president.az/en/articles/view/74889
   // Carpet presentation also reported at https://www.trend.az/azerbaijan/4252895.html
