@@ -6,6 +6,25 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // Reviewed December 4: three December 3 events and two historical gaps.
+  // Christmas video timestamp: https://www.trumpstruth.org/statuses/43804
+  // Huang hearing corroboration: https://www.thedailybeast.com/trump-takes-swipe-at-long-dead-president-in-390-word-rant
+  // Husted event date: https://www.govinfo.gov/content/pkg/DCPD-202600702/html/DCPD-202600702.htm
+  card("2026-12-03", "nobel-chair-replacement-conspiracy", "Finds a Nobel conspiracy in a staffing change",
+    "Norway's Labour Party declined to renew the Nobel chair's term. He declared it proof politicians had blocked his prize; the committee reaffirmed its independence.", 4, "Grievance",
+    "Reuters, via Investing.com", "https://www.investing.com/news/world-news/trump-says-nobel-chairs-ouster-shows-peace-prize-politically-controlled-5064764"),
+  card("2026-12-03", "huang-hearing-senator-insults-hoover", "Live-posts insults at Huang's questioners",
+    "As senators grilled Huang, he posted personal attacks on Warren and Blumenthal, praised the chip boss as Babe Ruth and announced he refused to become Herbert Hoover.", 4, "Off-script",
+    "Trump's Truth, archived December 3 post", "https://www.trumpstruth.org/statuses/43799"),
+  card("2026-12-03", "wonderful-life-ai-trump-reagan", "Shares a Christmas classic recast around himself",
+    "He shared an AI It's a Wonderful Life parody casting him as George Bailey, with Reagan showing how much America supposedly needed him.", 4, "Vanity",
+    "Mediaite", "https://www.mediaite.com/online/watch-trump-posts-fever-dream-ai-video-of-himself-in-magas-version-of-its-a-wonderful-life-guest-starring-ronald-reagan/"),
+  card("2025-07-29", "scotland-golf-launch-wonderful-news", "Upgrades fake news to wonderful at his golf launch",
+    "Opening his own Scottish golf course, he thanked the reporters covering it and granted them a day's promotion from 'fake news' to 'wonderful news.'", 4, "Vanity",
+    "Associated Press, via ClickOrlando", "https://www.clickorlando.com/news/world/2025/07/29/trump-caps-his-scottish-visit-by-opening-a-new-golf-course/"),
+  card("2026-10-12", "husted-youngstown-body-appraisal", "Turns a Senate endorsement into a body appraisal",
+    "At his Youngstown rally, he explained how he assessed Jon Husted's athletic credentials: inspecting his backside and admiring his hands, which he compared to claws.", 4, "Off-script",
+    "New York Post, via AOL", "https://www.aol.com/articles/trump-jokes-examining-gop-senator-025702000.html"),
   // Reviewed December 3: three December 2 episodes and a July 28, 2025 gap.
   // Museum exchange corroborated by the December 2 tour transcript:
   // https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-peoples-house-museum-tour-white-house-replica-december-2-2026/
