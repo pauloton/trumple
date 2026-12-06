@@ -6,6 +6,21 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // Reviewed December 5: two December 4 episodes and one March 2025 gap.
+  // Forest/peak orders are a new act beyond the December 2 airport threat.
+  // Atlantic phone interview date inferred from its Saturday-at-Bedminster account
+  // and reference to Columbia yielding the previous day (March 21). Confirmed trip:
+  // https://www.presidency.ucsb.edu/documents/pool-reports-march-22-2025
+  // The separate April 24 Oval Office interview and April 28 publication are not this event.
+  card("2026-12-04", "john-wayne-forest-peak-renaming", "Answers an airport snub with a forest rebrand",
+    "After Orange County dropped John Wayne's airport name, he signed orders renaming San Bernardino National Forest for Wayne and directing the same treatment for Santiago Peak.", 4, "Grievance",
+    "Reuters, via Investing.com", "https://www.investing.com/news/world-news/trump-signs-orders-renaming-california-forest-peak-after-john-wayne-airport-dispute-5068443"),
+  card("2026-12-04", "waltz-signal-chat-press-secretary", "Picks a press chief with accidental press access",
+    "He picked Mike Waltz for press secretary, praising his record in every role. Waltz had lost his security job after accidentally adding a journalist to a war-plans chat.", 4, "Cronyism",
+    "Associated Press", "https://apnews.com/article/trump-press-secretary-un-mike-waltz-65505a7128b82541f350eb46179e995c"),
+  card("2025-03-22", "atlantic-phone-run-country-world", "Adds running the world to his job description",
+    "Asked how his second term differed, he told The Atlantic he now ran the country and the world, expanding the job description over a call from his golf club.", 4, "Vanity",
+    "The Atlantic", "https://www.theatlantic.com/magazine/archive/2025/06/trump-second-term-comeback/682573/"),
   // Reviewed December 4: three December 3 events and two historical gaps.
   // Christmas video timestamp: https://www.trumpstruth.org/statuses/43804
   // Huang hearing corroboration: https://www.thedailybeast.com/trump-takes-swipe-at-long-dead-president-in-390-word-rant
