@@ -6,6 +6,27 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // Reviewed December 7: three recent stories and one January gap.
+  // Dec 6 deflation post timestamp: https://www.trumpstruth.org/statuses/43848
+  // AP report published Dec 7 UTC describes the Dec 6 post, not a new Dec 7 event.
+  // Purge-video repost corroboration: https://www.thedailybeast.com/trump-80-leaves-reporters-hanging-to-post-bunny-video
+  // Kennedy images were posted Dec 5, despite Dec 6 reporting. Archive: https://www.trumpstruth.org/statuses/43832
+  // January claim contradicted by MPD's Jan 1 release about a Dec 31 homicide:
+  // https://mpdc.dc.gov/release/mpd-investigating-37th-street-homicide
+  // CNN also checked the repeated claim on Jan 6:
+  // https://ktvz.com/politics/cnn-us-politics/2026/01/06/fact-check-trump-makes-false-claims-about-crime-january-6-and-the-economy-in-gop-speech/
+  card("2026-12-06", "inflation-deflation-rate-cut", "Rebrands rising prices as deflation",
+    "Demanding a giant Fed rate cut, he announced deflation in all caps. The Fed's preferred core price measure had risen 3.3% over the year.", 4, "Off-script",
+    "Associated Press, via Local 10", "https://www.local10.com/business/2026/12/07/fact-focus-trump-claims-there-is-no-real-inflation-demands-fed-cut-rates/"),
+  card("2026-12-06", "midterm-purge-video", "Recasts losing Congress as a political purge",
+    "After Republicans lost both chambers, he shared a video calling it a purge of career politicians and wondering whether someone had planned the whole thing.", 4, "Grievance",
+    "Trump's Truth, archived December 6 video", "https://www.trumpstruth.org/statuses/43859"),
+  card("2026-12-05", "kennedy-rendering-missing-parkway", "Makes a parkway vanish in his Kennedy makeover",
+    "He shared Kennedy Center makeover images with grand columns and a terrace. One rendering quietly left out Rock Creek Parkway.", 4, "Vanity",
+    "NBC4 Washington", "https://www.nbcwashington.com/news/local/trump-posts-pictures-that-appear-to-show-kennedy-center-post-renovation/4192238/?amp=1"),
+  card("2026-01-03", "dc-six-months-no-killings", "Finds six murder-free months that never happened",
+    "Claiming D.C. had gone six or seven months without a killing, he set aside the National Guard attack. Police had reported other recent homicides.", 4, "Off-script",
+    "Official January 3 press conference transcript", "https://www.govinfo.gov/content/pkg/DCPD-202600003/html/DCPD-202600003.htm"),
   // Reviewed December 5: two December 4 episodes and one March 2025 gap.
   // Forest/peak orders are a new act beyond the December 2 airport threat.
   // Atlantic phone interview date inferred from its Saturday-at-Bedminster account
