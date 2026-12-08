@@ -6,6 +6,24 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // Reviewed December 8: three December 7 stories and one June gap.
+  // TikTok remarks occurred on the Dec 7 red carpet; TIME published Dec 8.
+  // Video corroboration: https://www.youtube.com/watch?v=q1gVREQUQc8
+  // Empty-frame date is its documented appearance to reporters on Dec 7,
+  // not a claim about an unreported installation time or a future presidency.
+  // Promenade announcement corroboration: https://www.youtube.com/watch?v=Fe6_zYVvRw8
+  card("2026-12-07", "tiktok-settlement-arch-entitlement", "Claims TikTok money as his D.C. decorating fund",
+    "Asked why TikTok settlement money should pay for his arch, he said he was entitled to use it, citing $10 billion from a separate deal.", 4, "Vanity",
+    "TIME", "https://time.com/article/2026/12/08/trump-tiktok-settlement-fund-projects-washington-dc/"),
+  card("2026-12-07", "shutdown-global-troop-pullout", "Threatens a global troop pullout over a shutdown",
+    "He threatened to pull troops from Asia, Europe and Africa if Congress failed to fund the government, adding a military exit to the budget negotiations.", 4, "Escalation",
+    "ABC News", "https://abcnews.com/amp/Politics/trump-threatens-removal-us-troops-world-government-shuts/story?id=138726761"),
+  card("2026-12-07", "successor-empty-gold-frame", "Gives his successor a gold frame and no face",
+    "Reporters found a gold frame awaiting his successor in the presidential Walk of Fame, labeled 2029-2033 and asking who would fill it.", 4, "Vanity",
+    "Associated Press", "https://apnews.com/article/ba9b29ce4c7179ee988f87c7bdc56585"),
+  card("2026-06-04", "lincoln-trump-promenade-name", "Floats his own name beside Lincoln's memorial",
+    "Announcing a walkway from the Lincoln Memorial to the Potomac, he said people wanted to call it the Trump Promenade, while professing uncertainty about the honor.", 4, "Vanity",
+    "ABC News", "https://abcnews.com/amp/Politics/trump-announces-plan-add-promenade-lincoln-memorial/story?id=133597767"),
   // Reviewed December 7: three recent stories and one January gap.
   // Dec 6 deflation post timestamp: https://www.trumpstruth.org/statuses/43848
   // AP report published Dec 7 UTC describes the Dec 6 post, not a new Dec 7 event.
