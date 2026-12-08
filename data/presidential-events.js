@@ -14574,5 +14574,33 @@ export const PRESIDENTIAL_EVENTS = [
       }
     ],
     "status": "approved"
+  },
+  {
+    "id": "fr-2026-24970",
+    "date": "2026-12-08",
+    "title": "Signs off on Presidential Determination",
+    "hint": "Official paperwork followed under \"Presidential Determination Pursuant to Section 907 of the FREEDOM Support Act.\" Yes, it came with a presidential seal.",
+    "significance": 2,
+    "sources": [
+      {
+        "name": "Federal Register",
+        "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24970/presidential-determination-pursuant-to-section-907-of-the-freedom-support-act"
+      }
+    ],
+    "status": "approved"
+  },
+  {
+    "id": "fr-2026-24997",
+    "date": "2026-12-08",
+    "title": "Signs off on Granting Pardon to Joe Louis",
+    "hint": "Official paperwork followed under \"Granting Pardon to Joe Louis.\" Yes, it came with a presidential seal.",
+    "significance": 4,
+    "sources": [
+      {
+        "name": "Federal Register",
+        "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24997/granting-pardon-to-joe-louis"
+      }
+    ],
+    "status": "approved"
   }
 ];
