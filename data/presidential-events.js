@@ -14602,5 +14602,19 @@ export const PRESIDENTIAL_EVENTS = [
       }
     ],
     "status": "approved"
+  },
+  {
+    "id": "fr-2026-25042",
+    "date": "2026-12-09",
+    "title": "Signs off on Renaming Geographic Features in",
+    "hint": "Official paperwork followed under \"Renaming Geographic Features in the State of California To Preserve the Legacy of American Icon John Wayne.\" Yes, it came with a presidential seal.",
+    "significance": 2,
+    "sources": [
+      {
+        "name": "Federal Register",
+        "url": "https://www.federalregister.gov/documents/2026/12/09/2026-25042/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john"
+      }
+    ],
+    "status": "approved"
   }
 ];
