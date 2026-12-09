@@ -6,6 +6,19 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // Reviewed December 9: two recent stories and the original September naming ultimatum.
+  // Dec 8 park-closure date is Bowron's court testimony, not a future closure date.
+  // TSMC correction followed the Dec 4 groundbreaking; the report was updated Dec 5.
+  // December Kennedy Center recognition demands repeat the Sept 15 ultimatum.
+  card("2026-12-08", "potomac-closure-fifteen-to-fifty-one", "Turns a 15-month golf closure into 51",
+    "His park service told a judge East Potomac Park would close for 51 months, up from his promised 15. It deemed the plan uncontroversial enough to skip public comment.", 4, "Vanity",
+    "Associated Press", "https://apnews.com/article/eb24876f51e72b398277912a73f65691"),
+  card("2026-12-04", "tsmc-investment-double-count", "Adds $100 billion that TSMC already counted",
+    "At TSMC's Arizona groundbreaking, he raised its investment total to $365 billion. The company said it was still $265 billion; his White House stuck with his arithmetic.", 4, "Off-script",
+    "Reuters, via Investing.com", "https://www.investing.com/news/stock-market-news/tsmc-says-it-has-not-increased-investment-in-arizona-factory-5068464"),
+  card("2026-09-15", "kennedy-renovation-name-ultimatum", "Makes Kennedy Center repairs wait for his name",
+    "After a judge blocked his name on the Kennedy Center, he said he would withhold its congressionally funded renovation unless the building bore his name.", 4, "Vanity",
+    "ABC News", "https://abcnews.com/Politics/kennedy-niece-trump-holding-kennedy-center-hostage-amid/story?id=136488973"),
   // Reviewed December 8: three December 7 stories and one June gap.
   // TikTok remarks occurred on the Dec 7 red carpet; TIME published Dec 8.
   // Video corroboration: https://www.youtube.com/watch?v=q1gVREQUQc8
