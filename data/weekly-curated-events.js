@@ -6,6 +6,23 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // Reviewed December 10: two Dec 9 reception episodes, one Dec 6 missed repost, one April gap.
+  // Fencing video timestamp and transcript: https://www.trumpstruth.org/statuses/43852
+  // Walczak date is April 23, not the April 25 date in some secondary accounts.
+  // DOJ warrant: https://www.justice.gov/pardon/media/1397931/dl?inline=
+  // DOJ date table: https://www.justice.gov/pardon/clemency-grants-president-donald-j-trump-2025-present
+  card("2026-12-09", "hanukkah-bibi-crowd-briefing", "Gets his Israel briefing from the party guests",
+    "At his Hanukkah reception, he asked whether Bibi was winning. Guests filled him in on the deal to replace Netanyahu, and he asked whether it had been announced.", 4, "Off-script",
+    "Associated Press, via ABC News", "https://abcnews.com/Politics/wireStory/trump-invites-democrats-bucked-party-israel-white-house-138806003"),
+  card("2026-12-09", "hanukkah-epshteyn-spelling-aside", "Turns a lawyer's name into an Epstein aside",
+    "Introducing Boris Epshteyn at his Hanukkah reception, he stressed that the surname was spelled differently from 'the other,' then checked whether his lawyer came from Russia.", 4, "Off-script",
+    "The Daily Beast", "https://www.thedailybeast.com/president-trump-makes-awkward-jeffrey-epstein-reference-at-white-house-hanukkah-event"),
+  card("2026-12-06", "white-house-fence-election-conspiracy", "Gives White House fencing a conspiracy plot",
+    "He reposted a video linking White House fencing to a task force reviewing election data. The matching December deadlines supplied the intrigue, without evidence of a connection.", 4, "Grievance",
+    "PolitiFact", "https://politifact.com/article/2026/dec/08/white-house-fence-trump-task-force/"),
+  card("2025-04-23", "walczak-pardon-donor-mother", "Pardons a donor's son before prison check-in",
+    "Paul Walczak's tax-crime pardon spared him 18 months in prison and $4.4 million in restitution, weeks after his mother attended a $1 million Trump fundraiser.", 4, "Cronyism",
+    "The New York Times, via GV Wire", "https://gvwire.com/2025/05/27/trump-pardons-tax-cheat-after-mother-attends-1-million-dinner/"),
   // Reviewed December 9: two recent stories and the original September naming ultimatum.
   // Dec 8 park-closure date is Bowron's court testimony, not a future closure date.
   // TSMC correction followed the Dec 4 groundbreaking; the report was updated Dec 5.
