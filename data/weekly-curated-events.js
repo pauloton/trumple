@@ -6,6 +6,23 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // Reviewed December 11: two Dec 10 episodes, a missed Dec 4 speech, one 2025 pardon.
+  // Quantico transcript: https://rollcall.com/factbase/trump/transcript/donald-trump-speech-fbi-academy-graduation-ceremony-december-10-2026/
+  // Reagan speech: https://rollcall.com/factbase/trump/transcript/donald-trump-speech-reagan-national-defense-forum-california-december-4-2026/
+  // Schwartz pardon date: https://www.justice.gov/pardon/media/1418296/dl?inline=
+  // Schwartz lobbying payment: https://www.washingtonpost.com/politics/2025/11/23/joseph-schwartz-trump-pardon-fraud/
+  card("2026-12-10", "honorary-fbi-agent-badge", "Collects an FBI badge and jokes about a job swap",
+    "Kash Patel gave him an honorary FBI badge. He joked that he preferred the new job to the presidency and would report for duty the next morning.", 4, "Vanity",
+    "ABC News", "https://abcnews.com/Politics/trump-named-honorary-fbi-agent-visits-quantico-source/story?id=138811509"),
+  card("2026-12-10", "quantico-created-equal-genetics", "Finds fault with all men being created equal",
+    "At the FBI Academy, he scoffed at the Declaration's equality principle, claiming some people are born wanting to kill and blaming their genes.", 4, "Off-script",
+    "The Atlantic", "https://www.theatlantic.com/newsletters/2026/12/trump-fbi-commencement-men-created-equal/689752/"),
+  card("2026-12-04", "reagan-forum-great-november-election", "Finds a great election in his midterm drubbing",
+    "At the Reagan Library, he credited 'our great election on November 3rd' for his economic record, a month after Republicans lost both chambers.", 4, "Off-script",
+    "TheWrap", "https://www.thewrap.com/media-platforms/politics/rump-midterms-election-remarks-regan-defense-forum/"),
+  card("2025-11-14", "schwartz-pardon-lobbying-bill", "Pardons a nursing-home boss with a lobbying bill",
+    "He pardoned Joseph Schwartz for a $38 million tax fraud less than three months into a three-year sentence. Schwartz had paid $960,000 for pardon lobbying.", 4, "Cronyism",
+    "Reuters, via Investing.com", "https://www.investing.com/news/politics-news/lobbyist-for-man-pardoned-by-trump-in-plea-talks-on-extortion-charges-4601073"),
   // Reviewed December 10: two Dec 9 reception episodes, one Dec 6 missed repost, one April gap.
   // Fencing video timestamp and transcript: https://www.trumpstruth.org/statuses/43852
   // Walczak date is April 23, not the April 25 date in some secondary accounts.
