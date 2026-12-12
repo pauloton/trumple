@@ -6,6 +6,19 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // Reviewed December 12: one Dec 10 missed episode and two historical gaps.
+  // Vance question occurred Thursday Dec 10, not the Dec 11 reporting date.
+  // Gentile commutation date and terms: https://www.justice.gov/pardon/media/1419651/dl
+  // May 21 clock-cost post: https://www.presidency.ucsb.edu/documents/truth-social-posts-may-21-2026
+  card("2026-12-10", "vance-nation-or-children", "Sets Vance a patriotism test, then bans answers",
+    "At the Congressional Ball, he jokingly asked Vance whether he loved America as much as his children, then called it a career-ending question and told him not to answer.", 4, "Off-script",
+    "AL.com", "https://www.al.com/politics/2026/12/trump-at-wh-dinner-corners-vance-with-no-win-question-career-ender.html"),
+  card("2025-11-26", "gentile-twelve-day-commutation", "Cuts a seven-year fraud sentence to 12 days",
+    "He commuted David Gentile's seven-year fraud sentence after 12 days in prison. The investment boss had been convicted of deceiving more than 10,000 investors.", 4, "Cronyism",
+    "Associated Press, via Fast Company", "https://www.fastcompany.com/91451046/trump-commutes-prison-sentence-former-executive-convicted-ponzi-like-scheme"),
+  card("2026-05-21", "clock-tower-heavy-equipment-cost", "Prices clock changes in hundreds of millions",
+    "Backing permanent daylight saving time, he blamed clock changes for huge bills, citing heavy equipment for clock towers. Fact-checkers found no credible estimate for that expense.", 4, "Off-script",
+    "FactCheck.org", "https://www.factcheck.org/2026/06/trumps-push-to-make-daylight-saving-time-permanent/"),
   // Reviewed December 11: two Dec 10 episodes, a missed Dec 4 speech, one 2025 pardon.
   // Quantico transcript: https://rollcall.com/factbase/trump/transcript/donald-trump-speech-fbi-academy-graduation-ceremony-december-10-2026/
   // Reagan speech: https://rollcall.com/factbase/trump/transcript/donald-trump-speech-reagan-national-defense-forum-california-december-4-2026/
