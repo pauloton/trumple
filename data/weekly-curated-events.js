@@ -6,6 +6,23 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // Jackson Park post, Dec 12: https://www.trumpstruth.org/statuses/43941
+  // Kudlow share: https://www.trumpstruth.org/statuses/43938
+  // Original column: https://www.nysun.com/article/breaking-news-the-trump-economy-is-booming-inflation-is-easing-and-his-mojo-is-as-strong-as-ever
+  // Thanksgiving original and later reposts: https://www.trumpstruth.org/statuses/43749
+  // Doral announcement, pool reports 7 and 8: https://www.presidency.ucsb.edu/documents/pool-reports-september-5-2025
+  card("2026-12-12", "jackson-park-jesse-objection", "Speaks for Jesse Jackson on Jackson Park",
+    "When Chicago proposed dedicating Jackson Park to Jesse Jackson instead of Andrew, Trump defended the president and said the late civil rights leader wouldn't want the honor.", 4, "Off-script",
+    "Mediaite", "https://www.mediaite.com/politics/trump-baffled-by-obama-push-to-rename-andrew-jackson-park-after-jesse-jackson-if-jesse-were-here-he-wouldnt-want-it/"),
+  card("2026-12-12", "kudlow-mojo-breaking-news", "Shares 12-day-old breaking news about his mojo",
+    "He shared Larry Kudlow's November 30 column praising his economy and the staying power of his mojo, 'Breaking News' headline and all.", 4, "Vanity",
+    "The Daily Beast", "https://www.thedailybeast.com/trump-80-self-soothes-with-weeks-old-puff-piece-from-larry-kudlow"),
+  card("2026-11-26", "thanksgiving-veto-corleone", "Casts himself as 'Veto Corleone'",
+    "For Thanksgiving, he posted a Godfather parody of himself in a tuxedo, with a cat at his elbow and an oversized red veto stamp in hand.", 4, "Vanity",
+    "The Daily Beast", "https://www.thedailybeast.com/lame-duck-trump-80-indulges-in-weird-veto-corleone-mafia-boss-fantasy"),
+  card("2025-09-05", "g20-doral-venue-announcement", "Picks his own golf resort for the G20",
+    "He announced the G20 would meet at his Doral resort, the same place he'd tried to book for the G7. The White House said the club would host at cost.", 4, "Vanity",
+    "CBS News", "https://www.cbsnews.com/news/trump-g20-summit-2026-doral-resort-florida/"),
   // Reviewed December 12: one Dec 10 missed episode and two historical gaps.
   // Vance question occurred Thursday Dec 10, not the Dec 11 reporting date.
   // Gentile commutation date and terms: https://www.justice.gov/pardon/media/1419651/dl
