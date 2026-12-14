@@ -6,6 +6,35 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // Doral criticism before the Dec 13 press gaggle: https://www.washingtonpost.com/politics/2026/12/11/trump-doral-club-g20-world-leaders/267ca294-f565-11f1-86fa-1c77a3d526b5_story.html
+  // Sept 7 map: https://www.presidency.ucsb.edu/documents/truth-social-posts-september-7-2026
+  // New Mexico and moon posts at 1:48 and 1:56 p.m. ET: https://www.presidency.ucsb.edu/documents/truth-social-posts-september-6-2026
+  // White House video date: https://www.whitehouse.gov/videos/let-those-who-worship-evils-might-beware-my-power-green-lanterns-light/
+  // Washington tour caption: https://www.presidency.ucsb.edu/documents/truth-social-posts-august-16-2026
+  card("2026-12-13", "un-ambassador-ivanka-melania", "Looks close to home for a UN ambassador",
+    "He floated Melania and Ivanka for the UN post and predicted world peace with Ivanka in the job. She ruled herself out that evening.", 4, "Off-script",
+    "AFP", "https://www.afp.com/en/trump-floats-ivanka-next-un-ambassador-she-declines"),
+  card("2026-12-13", "doral-no-backlash-tillis", "Reports 'no backlash' over his Doral booking",
+    "Asked about hosting the G20 at his own resort, he told reporters everybody loved it. Republican Senator Thom Tillis had already called the choice absurd.", 4, "Vanity",
+    "White House press pool, via Forth", "https://www.forth.news/lists/whpool/Chzd3JuJ4NhzQe3eHEVSi"),
+  card("2026-09-07", "iceland-stars-stripes-map", "Puts Iceland under the Stars and Stripes",
+    "He posted a map draping the U.S. flag over Canada, Mexico, Greenland and even Iceland. Iceland summoned the U.S. ambassador for a word.", 4, "Off-script",
+    "The Washington Post", "https://www.washingtonpost.com/politics/2026/09/08/iceland-summons-us-envoy-over-trump-map-depicting-it-stars-stripes/"),
+  card("2026-09-06", "new-mexico-new-america-map", "Crosses Mexico out of New Mexico",
+    "He shared a map swapping 'Mexico' for 'America' and declared New America much more prestigious. The governor said the state's name wasn't up for debate.", 4, "Off-script",
+    "ABC News", "https://abcnews.com/US/trump-floats-renaming-new-mexico-new-america/story?id=136267637"),
+  card("2026-09-06", "moon-is-ours-flag", "Lays claim to the moon on Truth Social",
+    "Eight minutes after sharing a new name for New Mexico, he posted a picture of the lunar surface captioned 'THE MOON IS OURS' with an American flag.", 4, "Off-script",
+    "The Guardian", "https://www.theguardian.com/us-news/2026/sep/08/trump-labor-day-weekend-posts"),
+  card("2026-09-06", "white-house-green-lantern-wall", "Gets a border wall courtesy of Green Lantern",
+    "The White House posted an AI video casting him as Green Lantern. With a wave of his glowing ring, he put up a border wall and lit up American manufacturing.", 4, "Vanity",
+    "Mediaite", "https://www.mediaite.com/online/trump-plays-superhero-in-nutty-white-house-vid-showing-him-as-dc-comics-green-lantern/"),
+  card("2026-08-27", "lake-ontario-lake-america-order", "Renames a lake he shares with Canada",
+    "With 'Lake America' already on the map behind him, he ordered U.S. agencies to rename Lake Ontario. Canada stuck with Lake Ontario.", 4, "Off-script",
+    "Associated Press, via The Washington Post", "https://www.washingtonpost.com/politics/2026/08/27/lake-ontario-canada-america-trump-trade-war/b0c846c2-a23d-11f1-8606-1d40ad00172e_story.html"),
+  card("2026-08-16", "george-washington-ballroom-tour", "Thanks George Washington for ballroom tips",
+    "He posted an AI video giving George Washington a tour of the White House ballroom, then thanked him in the caption for his design ideas.", 4, "Vanity",
+    "The Independent", "https://www.independent.co.uk/news/world/americas/us-politics/trump-george-washington-ai-white-house-ballroom-b3034436.html"),
   // Jackson Park post, Dec 12: https://www.trumpstruth.org/statuses/43941
   // Kudlow share: https://www.trumpstruth.org/statuses/43938
   // Original column: https://www.nysun.com/article/breaking-news-the-trump-economy-is-booming-inflation-is-easing-and-his-mojo-is-as-strong-as-ever
