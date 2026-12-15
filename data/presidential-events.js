@@ -14616,5 +14616,19 @@ export const PRESIDENTIAL_EVENTS = [
       }
     ],
     "status": "approved"
+  },
+  {
+    "id": "fr-2026-25444",
+    "date": "2026-12-14",
+    "title": "Signs off on Providing an Order of Succession",
+    "hint": "Official paperwork followed under \"Providing an Order of Succession Within the Department of Justice.\" Yes, it came with a presidential seal.",
+    "significance": 2,
+    "sources": [
+      {
+        "name": "Federal Register",
+        "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25444/providing-an-order-of-succession-within-the-department-of-justice"
+      }
+    ],
+    "status": "approved"
   }
 ];
