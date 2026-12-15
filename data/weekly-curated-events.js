@@ -6,6 +6,43 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // India signing ceremony, joint statement: https://ustr.gov/sites/default/files/files/Press/Releases/2026/JS%20on%20Interim%20BTA%2012.14.2026.pdf
+  // G20 arrivals and Hanoi approval date: https://apnews.com/article/c8c425776213ff2c2cdde0eba92aeed1
+  // Congressional Ball, Dec 10: https://www.rollcall.com/factbase/trump/transcript/donald-trump-remarks-congressional-ball-white-house-december-10-2026/
+  // Ingraham interview recorded Nov 10, 2025: https://www.presidency.ucsb.edu/documents/digest-other-white-house-announcements-6216
+  card("2026-12-14", "g20-turnpike-marine-one", "Touts an empty turnpike after flying to dinner",
+    "Florida closed 70 miles of turnpike for the drive to his G20 dinner. Trump, who took Marine One, told guests he'd never seen the road so empty.", 4, "Off-script",
+    "The Washington Post", "https://www.washingtonpost.com/politics/2026/12/14/trump-holds-g-20-dinner-mar-a-lago-snarling-florida-traffic/"),
+  card("2026-12-14", "g20-wedding-ballroom", "Ties his ballroom's fate to his marriage",
+    "He joked to G20 guests that he'd tear down the ballroom he built for his wedding as soon as the marriage ended, adding, 'But that’s not going to be for a long time.'", 4, "Off-script",
+    "The Daily Beast", "https://www.thedailybeast.com/trump-starts-speech-to-world-leaders-at-g20-with-jab-at-wife-melania"),
+  card("2026-12-14", "g20-dinner-generally-great", "Tells his dinner guests he dislikes a few",
+    "Over dinner at Mar-a-Lago, he called the assembled leaders 'generally great' and confessed there were a few he didn't respect 'even in the slightest.'", 4, "Off-script",
+    "Associated Press", "https://apnews.com/article/c8c425776213ff2c2cdde0eba92aeed1"),
+  card("2026-12-14", "g20-red-carpet-break", "Sits out most of his own receiving line",
+    "After a lull on the red carpet, the Trumps went inside. Most G20 guests made their own way in before the hosts reappeared to greet Xi Jinping.", 3, "Off-script",
+    "The Daily Beast", "https://www.thedailybeast.com/donald-trumps-big-g20-dinner-gets-off-to-a-bizarre-start"),
+  card("2026-12-14", "modi-oval-office-carpet", "Breaks in a spare Oval Office with Modi",
+    "He invited Narendra Modi onto the white carpet in a replica Oval Office built at his golf club. A few footsteps later, he joked, 'Now the carpet’s ruined.'", 4, "Vanity",
+    "The Indian Express", "https://indianexpress.com/article/world/us-india-trade-deal-signed-updates-trump-modi-oval-office-replica-doral-11005964/"),
+  card("2026-12-14", "india-deal-signature", "Jumps the gun on signing a deal with India",
+    "He said he was signing a trade deal with India. At the ceremony, officials signed a statement saying the two sides would now get the deal ready to sign.", 4, "Off-script",
+    "Associated Press", "https://apnews.com/article/c8c425776213ff2c2cdde0eba92aeed1"),
+  card("2026-12-14", "hanoi-tower-photo", "Waves off a conflict over Hanoi's Trump Tower",
+    "Days after Hanoi approved a $920 million Trump Tower, he signed a trade deal with Vietnam. Asked about a conflict, he said he hadn't even seen a picture of the tower.", 4, "Off-script",
+    "Associated Press", "https://apnews.com/article/c8c425776213ff2c2cdde0eba92aeed1"),
+  card("2026-12-14", "g20-short-beautiful-lunch", "Puts long-winded leaders on a shorter lunch",
+    "As the G20 speeches ran over, he warned the long talkers, 'You know who you are,' and trimmed a 'long, beautiful lunch' to a 'short, beautiful lunch.'", 3, "Off-script",
+    "The Independent", "https://www.independent.co.uk/bulletin/news/trump-g20-summit-miami-speakers-b3102636.html"),
+  card("2026-12-10", "congressional-ball-two-stars", "Finds room for just one star in the family",
+    "Introducing Melania at the Congressional Ball, he called her brilliant, wonderful and 'very difficult,' then joked about losing top billing to her documentary.", 4, "Vanity",
+    "The New Republic", "https://newrepublic.com/post/218900/trump-insults-melania-congressional-ball"),
+  card("2025-12-24", "norad-bad-santa-coal", "Talks up coal on the Santa hotline",
+    "On NORAD's Santa line, he told one child he was keeping out a 'bad Santa.' When another said she didn't want coal, he asked, 'You mean clean, beautiful coal?'", 4, "Off-script",
+    "CBS News", "https://www.cbsnews.com/news/trump-norad-santa-tracker-calls-bad-santa-clean-coal-christmas-eve/"),
+  card("2025-11-10", "eisenhower-white-paint-mockup", "Gives the White House a matching neighbor on paper",
+    "He showed Laura Ingraham a mock-up of the gray Eisenhower Building painted white. She asked if it looked like a 'big white blob.' He said it brought out the detail.", 4, "Vanity",
+    "The Independent", "https://www.independent.co.uk/tv/news/trump-dc-renovation-plan-fox-news-b2864809.html"),
   // Doral criticism before the Dec 13 press gaggle: https://www.washingtonpost.com/politics/2026/12/11/trump-doral-club-g20-world-leaders/267ca294-f565-11f1-86fa-1c77a3d526b5_story.html
   // Sept 7 map: https://www.presidency.ucsb.edu/documents/truth-social-posts-september-7-2026
   // New Mexico and moon posts at 1:48 and 1:56 p.m. ET: https://www.presidency.ucsb.edu/documents/truth-social-posts-september-6-2026
