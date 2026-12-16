@@ -6,6 +6,62 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // Dec 15 pool reports 2 and 12, leaders and $4 trillion: https://zenniereport.com/2026/12/15/white-house-press-pool-reports-2026-12-15/
+  // Doral Declaration, footnote 1: https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/
+  // Dec 14 dinner: https://trump-archive.com/item/4af0bff2-678f-4b5e-8bd3-f8f3afa7feca
+  // Binder remarks: https://trump-archive.com/item/82d4d655-e632-4aa7-9e3b-cebf437500d7
+  // Dec 12 arrival: https://www.democrats.senate.gov/newsroom/trump-transcripts/transcript-president-trump-speaks-with-reporters-after-air-force-one-arrival_-121226
+  // Dec 9 reception: https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-chanukah-reception-white-house-december-9-2026/
+  // Dec 17 address: https://millercenter.org/the-presidency/presidential-speeches/december-17-2025-address-nation
+  // Aug 26 statement: https://www.presidency.ucsb.edu/documents/statement-the-cracker-barrel-logo
+  card("2026-12-15", "doral-collins-corruption", "Turns a corruption question back on CNN",
+    "When Kaitlan Collins pressed him on hosting the G20 at his own resort, he called the room rates 'peanuts' and declared Collins the corrupt one.", 4, "Grievance",
+    "Associated Press", "https://apnews.com/article/trump-g20-corruption-doral-581fbb14c0355814e7f8657aeb9c9912"),
+  card("2026-12-15", "christmas-different-dates", "Discovers Christmas has more than one date",
+    "Discussing a holiday ceasefire in Ukraine, he confessed it was news to him that Christmas could fall on any date but December 25.", 4, "Off-script",
+    "Associated Press", "https://apnews.com/article/f8d79142d5e13539b1661991a771e148"),
+  card("2026-12-15", "g20-vicious-now-nice", "Pronounces two 'vicious' leaders nice now",
+    "Sitting between the leaders of Armenia and Azerbaijan, he called them 'violent, vicious men' who'd both turned nice and pronounced it a miracle.", 4, "Off-script",
+    "The Daily Beast", "https://www.thedailybeast.com/armenian-prime-minister-nikol-pashinyan-stunned-as-trump-insults-him-to-his-face"),
+  card("2026-12-15", "g20-doral-si-footnote", "Gets his own AI footnote at the G20",
+    "The G20 used his preferred 'Super Intelligence' in its declaration. A footnote explained the courtesy and translated it back into AI.", 4, "Vanity",
+    "Associated Press", "https://apnews.com/article/f8d79142d5e13539b1661991a771e148"),
+  card("2026-12-15", "g20-liberty-fanfare", "Has to talk over his own entrance music",
+    "He swept into the G20 to John Williams's 'Liberty Fanfare' and promptly had trouble making himself heard over it as he greeted other leaders.", 3, "Off-script",
+    "The Daily Beast", "https://www.thedailybeast.com/trump-attempts-grand-entrance-in-epic-fail"),
+  card("2026-12-15", "burnham-windmills-chancellor", "Takes a detour from Britain to bash Germany",
+    "Asked how he got on with Britain's prime minister, he worked his way through North Sea oil and windmills to calling Germany's chancellor 'a disaster.'", 4, "Off-script",
+    "The Daily Beast", "https://www.thedailybeast.com/trump-blasts-key-ally-with-jaw-dropping-insult"),
+  card("2026-12-15", "g20-four-trillion-little-bit", "Sizes up $4 trillion as 'a little bit'",
+    "He claimed he'd created $25 trillion in wealth and blamed the midterms for losing 'a little bit' of it. By his own reckoning, that bit came to $4 trillion.", 3, "Vanity",
+    "White House press pool, via Zennie Report", "https://zenniereport.com/2026/12/15/white-house-press-pool-reports-2026-12-15/"),
+  card("2026-12-14", "g20-leather-binders-press", "Warns the G20 about binder theft",
+    "Showing off the personalized leather binders, he joked that any left behind would go straight to the waiters or the press, then settled on the press.", 4, "Off-script",
+    "The New Republic", "https://newrepublic.com/post/219032/donald-trump-g20-merch-goody-bag"),
+  card("2026-12-14", "g20-sheinbaum-ballet", "Introduces Mexico's president by way of ballet",
+    "At dinner he marveled that a ballet dancer became president of Mexico. Claudia Sheinbaum later noted she'd picked up a Ph.D. in her spare time.", 4, "Off-script",
+    "Associated Press", "https://apnews.com/article/f8d79142d5e13539b1661991a771e148"),
+  card("2026-12-14", "g20-toast-without-glass", "Proposes a toast and walks off without a glass",
+    "He said he'd like to raise a glass to the world leaders at Mar-a-Lago, then walked offstage past a waiter bringing him one.", 3, "Off-script",
+    "The Daily Beast", "https://www.thedailybeast.com/trump-80-makes-awkward-move-during-banquet-toast"),
+  card("2026-12-12", "southern-white-house-all-work", "Calls his Florida stay 'all about work'",
+    "Arriving in Florida, he said his stay at the 'Southern White House' was all about work. His schedule allowed for 23 days away from Washington, with golf on day two.", 3, "Off-script",
+    "Associated Press", "https://apnews.com/article/trump-christmas-trip-maralago-golf-528df4f85e9a1775124f48e6120fe65c"),
+  card("2026-12-09", "hanukkah-sid-rosenberg", "Tells Sid Rosenberg just how much he likes him",
+    "He spotted radio host Sid Rosenberg at the White House reception and went straight from 'I’m attracted to him' to 'I’m very deeply attracted to him.'", 3, "Off-script",
+    "The Daily Beast", "https://www.thedailybeast.com/thirsty-trump-reveals-hes-deeply-attracted-to-male-maga-host"),
+  card("2025-12-17", "warrior-dividend-housing", "Rebrands housing money as a 'warrior dividend'",
+    "He credited tariffs and his tax bill for $1,776 troop checks. Congress had already set aside the money to help cover military housing costs.", 4, "Vanity",
+    "ABC News", "https://abcnews.com/Politics/trump-teased-warrior-dividend-checks-money-allotted-congress/story?id=128523188"),
+  card("2025-09-02", "labor-day-death-rumor", "Offers his posting history as proof of life",
+    "Asked how he'd learned he was dead, he said he'd missed the rumor and recounted a busy weekend of interviews, a golf club visit and some 'pretty poignant' posts.", 3, "Off-script",
+    "RealClearPolitics", "https://www.realclearpolitics.com/video/2025/09/02/doocy_to_trump_did_you_hear_this_weekend_that_you_were_dead.html"),
+  card("2025-08-26", "cracker-barrel-old-timer", "Goes to bat for Cracker Barrel's Old Timer",
+    "He urged Cracker Barrel to bring back its old logo, then congratulated the chain on restoring the man in overalls and told it to 'make lots of money.'", 4, "Off-script",
+    "The Washington Post", "https://www.washingtonpost.com/nation/2025/08/26/cracker-barrel-old-logo-back-trump/"),
+  card("2025-08-03", "sweeney-jeans-registration", "Reviews a jeans ad by voter registration",
+    "When a reporter told him Sydney Sweeney was a registered Republican, he decided her American Eagle jeans ad was fantastic, provided the reporter had her party right.", 4, "Off-script",
+    "ABC News", "https://abcnews.com/GMA/Culture/trump-praises-sydney-sweeney-amid-american-eagle-jeans/story?id=124347376"),
   // India signing ceremony, joint statement: https://ustr.gov/sites/default/files/files/Press/Releases/2026/JS%20on%20Interim%20BTA%2012.14.2026.pdf
   // G20 arrivals and Hanoi approval date: https://apnews.com/article/c8c425776213ff2c2cdde0eba92aeed1
   // Congressional Ball, Dec 10: https://www.rollcall.com/factbase/trump/transcript/donald-trump-remarks-congressional-ball-white-house-december-10-2026/
