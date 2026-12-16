@@ -14644,5 +14644,33 @@ export const PRESIDENTIAL_EVENTS = [
       }
     ],
     "status": "approved"
+  },
+  {
+    "id": "fr-2026-25680",
+    "date": "2026-12-16",
+    "title": "Creates National Compact To Defeat Violent Crime",
+    "hint": "The presidential record calls it \"Establishing the National Compact To Defeat Violent Crime.\" The paperwork arrived with consequences.",
+    "significance": 4,
+    "sources": [
+      {
+        "name": "Federal Register",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25680/establishing-the-national-compact-to-defeat-violent-crime"
+      }
+    ],
+    "status": "approved"
+  },
+  {
+    "id": "fr-2026-25681",
+    "date": "2026-12-16",
+    "title": "Authorizes General Services Administration",
+    "hint": "Official paperwork followed under \"Authorizing the General Services Administration To Construct, Maintain, and Operate the Douglas Commercial.\" Yes, it came with a presidential seal.",
+    "significance": 2,
+    "sources": [
+      {
+        "name": "Federal Register",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25681/authorizing-the-general-services-administration-to-construct-maintain-and-operate-the-douglas"
+      }
+    ],
+    "status": "approved"
   }
 ];
