@@ -14630,5 +14630,19 @@ export const PRESIDENTIAL_EVENTS = [
       }
     ],
     "status": "approved"
+  },
+  {
+    "id": "fr-2026-25588",
+    "date": "2026-12-15",
+    "title": "Orders protections for Americans From Foreign",
+    "hint": "Official paperwork followed under \"Protecting Americans From Foreign Extremism.\" Yes, it came with a presidential seal.",
+    "significance": 3,
+    "sources": [
+      {
+        "name": "Federal Register",
+        "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25588/protecting-americans-from-foreign-extremism"
+      }
+    ],
+    "status": "approved"
   }
 ];
