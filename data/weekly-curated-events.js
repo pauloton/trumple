@@ -6,6 +6,46 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // Veto timing, Dec 16: https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561
+  // Python repost: https://www.trumpstruth.org/statuses/43958
+  // Coin toss result: https://www.golfchannel.com/pga-tour/live/2026-optum-golf-channel-games-live-updates-highlights-and-scoring-from-team-scheffler-and-team-mcilroy
+  // Dec 15, notes at the plenary: https://zenniereport.com/2026/12/15/white-house-press-pool-reports-2026-12-15/
+  // Trump's earlier description of Epstein: https://abcnews.com/Politics/trumps-comments-epstein-raise-new-questions-fell/story?id=124211483
+  // Memorial Day post: https://www.presidency.ucsb.edu/documents/truth-social-posts-may-26-2025
+  // Ramaphosa exchange: https://www.presidency.ucsb.edu/documents/remarks-prior-meeting-with-president-matamela-cyril-ramaphosa-south-africa-and-exchange
+  card("2026-12-16", "epstein-files-veto-yips", "Gives Congress a diagnosis in his Epstein veto",
+    "Minutes before the deadline, he vetoed a bill to release more Epstein records, telling Congress that lawmakers too scared to oppose it had the 'Epstein Yips.'", 5, "Grievance",
+    "Associated Press via Fox 8", "https://www.fox8live.com/2026/12/17/trump-vetoes-jeffrey-epstein-files-bill-rejecting-bipartisan-demands-more-transparency/"),
+  card("2026-12-16", "red-cross-headquarters-library", "Eyes Red Cross headquarters for a Trump museum",
+    "He told The Washington Post he was sizing up the American Red Cross headquarters for a West Wing expansion or, just possibly, a museum for his presidential library.", 4, "Vanity",
+    "The Washington Post", "https://www.washingtonpost.com/investigations/2026/12/16/trump-confirms-interest-historic-red-cross-headquarters-possibly-library-museum/"),
+  card("2026-12-16", "g20-photos-tmz-python", "Follows his G20 photos with a runaway python",
+    "After posting photos with Xi Jinping, he shared a TMZ clip of a 12-foot python busting out of its glass case, then went back for the caption.", 4, "Off-script",
+    "The Daily Beast", "https://www.thedailybeast.com/trump-posts-crazed-slop-after-sleeping-through-his-tacky-summit"),
+  card("2026-12-16", "golf-games-scheffler-tails", "Apologizes to Scheffler for tossing tails",
+    "He lobbed the coin onto the grass at his golf club. When tails gave Rory McIlroy first pick, Trump turned to Scottie Scheffler, who'd called heads, and apologized.", 3, "Off-script",
+    "The Daily Beast", "https://www.thedailybeast.com/trump-kicks-off-golf-games-with-an-embarrassing-coin-toss"),
+  card("2026-12-15", "g20-wright-note-eyes", "Gets a note at the G20 with his eyes shut",
+    "Cameras at his own summit caught him with his eyes closed just as Energy Secretary Chris Wright tried to slip him a note.", 3, "Off-script",
+    "The Daily Beast", "https://www.thedailybeast.com/sleepy-trump-80-snoozes-through-second-day-of-miami-g20-summit"),
+  card("2026-12-14", "g20-press-room-trump-water", "Hosts the G20 with $3 Trump water on the menu",
+    "Reporters covering his summit at Doral said they couldn't find free tap water in the press room. Trump Spring Water was available for $3 a bottle.", 4, "Vanity",
+    "AL.com", "https://www.al.com/politics/2026/12/greedy-trump-attacked-for-making-journalists-pay-for-this-at-g20-summit.html"),
+  card("2026-12-10", "epstein-bill-friend-denial", "Counts Epstein's friends and rules himself out",
+    "Asked about releasing more files, he said Democrats were Epstein's friends and added, 'I wasn’t his friend.' He once described Epstein as a 'terrific guy.'", 4, "Off-script",
+    "The Daily Beast", "https://www.thedailybeast.com/panicked-trump-makes-bonkers-epstein-claim"),
+  card("2025-07-22", "late-night-kimmel-fallon-order", "Predicts which Jimmy will go first",
+    "With CBS winding down Stephen Colbert's show, he tipped Jimmy Kimmel to go next, followed by Jimmy Fallon, in what he called the 'Late Night Sweepstakes.'", 4, "Grievance",
+    "LateNighter", "https://latenighter.com/news/trump-says-kimmel-fallon-are-next-to-go-kimmel-hits-back/"),
+  card("2025-06-18", "juventus-womens-team", "Asks Juventus if a woman could make the team",
+    "He put the question to the men's squad in the Oval Office. Their general manager reminded him Juventus already had a very good women's team.", 4, "Off-script",
+    "The Washington Post", "https://www.washingtonpost.com/sports/2025/06/19/trump-juventus-transgender-athletes-white-house/"),
+  card("2025-05-26", "memorial-day-including-scum", "Extends Memorial Day wishes to 'the scum'",
+    "His all-caps holiday greeting went from 'HAPPY MEMORIAL DAY TO ALL' to 'INCLUDING THE SCUM' in the space of a comma.", 4, "Grievance",
+    "The Washington Post", "https://www.washingtonpost.com/politics/2025/05/26/memorial-day-trump-honors-fallen-soldiers-celebrates-political-wins/"),
+  card("2025-05-21", "ramaphosa-no-plane", "Tells South Africa he'd take a plane too",
+    "When Cyril Ramaphosa joked he was sorry he had no plane to give him, Trump said he wished he did and would gladly accept one for the U.S. Air Force.", 4, "Off-script",
+    "The Guardian", "https://www.theguardian.com/us-news/2025/may/21/trump-south-africa-cyril-ramaphosa"),
   // Dec 15 pool reports 2 and 12, leaders and $4 trillion: https://zenniereport.com/2026/12/15/white-house-press-pool-reports-2026-12-15/
   // Doral Declaration, footnote 1: https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/
   // Dec 14 dinner: https://trump-archive.com/item/4af0bff2-678f-4b5e-8bd3-f8f3afa7feca
