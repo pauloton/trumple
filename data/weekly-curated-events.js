@@ -6,6 +6,34 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // Morning veto post and vote: https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/
+  // Earlier Ford claim, 42:25: https://scribehawk.com/transcript/watch-cnbcs-full-interview-with-president-trump
+  // Macron post at 1:15 a.m. EDT: https://www.trumpstruth.org/statuses/31519
+  // UK signing: https://www.investing.com/news/world-news/trump-starmer-say-usuk-trade-deal-finalized-4098112
+  card("2026-12-17", "epstein-override-vote", "Says he'd probably override his own veto",
+    "He vowed to veto the Epstein files bill 'again and again' if resubmitted. Once Congress overrode him, he said he'd probably have voted with them.", 5, "Off-script",
+    "The New Republic", "https://newrepublic.com/post/219208/trump-rages-congress-overrides-epstein-veto"),
+  card("2026-12-17", "ford-seven-days-sunday", "Puts Ford on a 24/7 schedule, Sundays pending",
+    "Two weeks after telling CNBC a Ford plant ran seven days a week, or maybe six, he told Maria Bartiromo, 'I'm not sure about Sunday, but they're going 24/7.'", 3, "Off-script",
+    "America Business Forum interview transcript", "https://trump-archive.com/item/2c83996a-2095-44ba-908a-605c9a36be35"),
+  card("2026-12-15", "crimea-various-oceans", "Gives Crimea four sides and 'various oceans'",
+    "At the G20, he compared Crimea to Florida 'because it's south' and put oceans on all four sides. The peninsula borders the Black Sea and the Sea of Azov.", 4, "Off-script",
+    "Associated Press via ABC News", "https://abcnews.com/Politics/wireStory/fact-focus-false-misleading-claims-trump-made-g20-138987043"),
+  card("2026-03-12", "iran-world-cup-welcome", "Welcomes Iran to the World Cup with a warning",
+    "In a single sentence, he welcomed Iran's soccer team to the World Cup and suggested the players stay away 'for their own life and safety.'", 4, "Off-script",
+    "ITV News", "https://www.itv.com/news/2026-03-12/trump-warns-iran-not-to-play-in-2026-world-cup-for-their-own-life-and-safety"),
+  card("2026-02-24", "pelosi-insider-trading-applause", "Checks if Pelosi joined the standing ovation",
+    "When lawmakers applauded his call to curb insider trading at the State of the Union, he paused to ask, 'Did Nancy Pelosi stand up, if she's here?'", 3, "Off-script",
+    "Fox News", "https://www.foxnews.com/politics/trump-takes-jab-at-pelosi-by-over-history-controversial-stock-trading.amp"),
+  card("2025-09-30", "quantico-cities-training-grounds", "Offers up US cities for military practice",
+    "Addressing generals and admirals at Quantico, he proposed using American cities he deemed dangerous as 'training grounds' for a 'war from within.'", 5, "Escalation",
+    "Defense News", "https://www.defensenews.com/pentagon/2025/09/30/trump-suggests-using-us-cities-as-training-grounds-for-military/"),
+  card("2025-06-17", "macron-g7-exit-teaser", "Tells Macron he's wrong, leaves him guessing",
+    "From Air Force One, he scolded Macron for linking his early G7 exit to a possible Iran-Israel ceasefire. His own explanation was 'Much bigger than that.'", 3, "Grievance",
+    "Associated Press via CityNews", "https://halifax.citynews.ca/2025/06/17/a-jab-from-33000-feet-cools-trump-macron-ties-but-is-it-just-a-passing-frost/"),
+  card("2025-06-16", "starmer-trade-papers-eu", "Drops the UK trade deal and calls it an EU deal",
+    "Keir Starmer picked up the papers Trump dropped at the G7. Trump blamed the breeze, then announced their trade agreement with the European Union.", 4, "Off-script",
+    "G7 remarks via GovInfo", "https://www.govinfo.gov/content/pkg/DCPD-202500698/pdf/DCPD-202500698.pdf"),
   // Veto timing, Dec 16: https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561
   // Python repost: https://www.trumpstruth.org/statuses/43958
   // Coin toss result: https://www.golfchannel.com/pga-tour/live/2026-optum-golf-channel-games-live-updates-highlights-and-scoring-from-team-scheffler-and-team-mcilroy
