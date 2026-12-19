@@ -6,6 +6,35 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // Dec 18, troop count and Blackwell remarks: https://trump-archive.com/item/a6cb5bcc-ffa5-499a-bad3-bb95a909c0f8
+  // Dec 18, meeting with Lee and questions for Rubio: https://tommyxtopher.substack.com/p/trump-mar-a-lago-photo-ops-with-south
+  // New Year's Eve auction: https://www.theartnewspaper.com/2026/01/02/sweet-jesustrump-auctions-off-a-christ-painting-made-in-ten-minutes
+  // Press lunch menu: https://www.presidency.ucsb.edu/documents/pool-reports-december-28-2025
+  // Fort Knox remarks: https://www.govinfo.gov/content/pkg/DCPD-202500285/pdf/DCPD-202500285.pdf
+  card("2026-12-18", "south-korea-troop-count", "Rounds 28,500 troops up to 45,000",
+    "Pressing South Korea's president to pay more for US troops, he counted 45,000 of them in South Korea. Reuters put the figure at about 28,500.", 4, "Off-script",
+    "Reuters via The Straits Times", "https://www.straitstimes.com/world/united-states/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more"),
+  card("2026-12-18", "blackwell-chips-taiwan-china", "Locates Nvidia's chips in Taiwan, then China",
+    "Discussing export limits on Nvidia's Blackwell chips, he narrowed down their origin to 'Taiwan, to be exact' and, in the next breath, China.", 4, "Off-script",
+    "Mar-a-Lago press conference transcript", "https://trump-archive.com/item/a6cb5bcc-ffa5-499a-bad3-bb95a909c0f8"),
+  card("2026-12-18", "lutnick-bessent-probably-unity", "Declares 'probably unity' in his Cabinet",
+    "After Howard Lutnick and Scott Bessent met with him over the Nvidia dispute, he reported 'unity' and immediately revised it to 'probably unity.'", 3, "Off-script",
+    "Mar-a-Lago press conference transcript", "https://trump-archive.com/item/a6cb5bcc-ffa5-499a-bad3-bb95a909c0f8"),
+  card("2026-12-18", "rubio-typical-jeff-question", "Adds a 'Jeff' category to stupid questions",
+    "When a reporter asked Marco Rubio what he'd told Trump about Alice Huang, Rubio declined to say. Trump weighed in with 'a typical Jeff stupid question.'", 3, "Grievance",
+    "Mar-a-Lago video and transcript via Tommy Christopher", "https://tommyxtopher.substack.com/p/trump-mar-a-lago-photo-ops-with-south"),
+  card("2025-12-31", "jesus-portrait-auction-autograph", "Offers to autograph a portrait of Jesus",
+    "At his New Year's Eve charity auction, he offered to sign Vanessa Horabuena's freshly painted Jesus to bump up the bidding. It sold for $2.75 million.", 4, "Vanity",
+    "White House press pool via the American Presidency Project", "https://www.presidency.ucsb.edu/documents/pool-reports-december-31-2025"),
+  card("2025-12-28", "zelensky-press-lunch-bribe", "Asks if lunch counts as bribing the press",
+    "Before feeding reporters at his meeting with Zelenskyy, he asked if they'd consider lunch a bribe. The offer included coconut shrimp and pigs in a blanket.", 3, "Off-script",
+    "The Independent", "https://www.independent.co.uk/news/world/americas/us-politics/trump-zelensky-meeting-reporters-lunch-b2891413.html"),
+  card("2025-02-19", "fort-knox-gold-check", "Wants to check Fort Knox for gold",
+    "He told reporters aboard Air Force One he wanted to make sure the gold was still at Fort Knox. 'If the gold isn't there, we're going to be very upset.'", 4, "Off-script",
+    "Bloomberg", "https://news.bgov.com/bloomberg-government-news/trump-says-he-will-check-amount-of-gold-stored-at-fort-knox"),
+  card("2025-02-16", "daytona-favorite-president", "Leads the Daytona field in his armored limo",
+    "Before the Daytona 500, he rode around the track ahead of the NASCAR drivers and introduced himself as 'your favorite president.'", 3, "Vanity",
+    "Associated Press via Local 4", "https://www.clickondetroit.com/sports/2025/02/16/daytona-500-stopped-by-rain-after-11-laps-with-trump-on-hand-for-nascars-biggest-race/"),
   // Morning veto post and vote: https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/
   // Earlier Ford claim, 42:25: https://scribehawk.com/transcript/watch-cnbcs-full-interview-with-president-trump
   // Macron post at 1:15 a.m. EDT: https://www.trumpstruth.org/statuses/31519
