@@ -6,6 +6,25 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // Dec 19, Reflecting Pool at 3:54 p.m. ET: https://www.trumpstruth.org/statuses/43994
+  // Dec 19, arch at 3:55 p.m. ET: https://www.trumpstruth.org/statuses/43993
+  // Reporting on the June, July and September fishing remarks: https://www.asiaone.com/world/scallops-in-sharks-out-why-trump-cant-stop-talking-about-water
+  // July 3 posts ahead of the Mount Rushmore speech: https://www.presidency.ucsb.edu/documents/truth-social-posts-july-3-2026
+  card("2026-12-19", "reflecting-pool-trump-arch-sunset", "Adds his name to a National Mall sunset",
+    "He posted a sunset over the Reflecting Pool, then a minute later shared a version with a giant arch bearing five stars and the word 'TRUMP.'", 4, "Vanity",
+    "The Daily Beast", "https://www.thedailybeast.com/trump-posts-arch-ai-slop-as-melania-battles-epstein-claims"),
+  card("2026-09-17", "bass-pro-fishing-ban-joke", "Teases the Bass Pro boss with a fishing ban",
+    "At a dinner celebrating longer fishing seasons, he joked about banning fishing for a day or two, just until Bass Pro founder Johnny Morris called to beg.", 4, "Off-script",
+    "Rose Garden dinner transcript", "https://trump-archive.com/item/ae9fba53-f23b-48d2-91e0-7e57b38d8039"),
+  card("2026-07-03", "rushmore-gold-fifth-face", "Squeezes in beside Lincoln on Mount Rushmore",
+    "Before his Mount Rushmore speech, he posted a video that gave the mountain a coat of gold and Abraham Lincoln a new neighbor.", 4, "Vanity",
+    "ABC News", "https://abcnews.com/Politics/trump-heads-mount-rushmore-kick-off-america-250/story?id=134443201"),
+  card("2026-07-02", "scallops-day-midterms", "Turns National Scallops Day into a voting guide",
+    "He declared National Scallops Day, dubbed himself 'the Fishermen's Friend' and urged a Republican vote lest the communists put an end to fishing.", 4, "Off-script",
+    "Truth Social via the American Presidency Project", "https://www.presidency.ucsb.edu/documents/truth-social-posts-july-2-2026"),
+  card("2026-06-11", "fishermen-vote-hundred-ten-percent", "Asks if he won 99% or 100% of the fishing vote",
+    "At an Oval Office fishing event, he asked if just 99% of fishermen had voted for him. Brent Fulcher of the North Carolina Fisheries Association offered 110%.", 3, "Vanity",
+    "Oval Office remarks via GovInfo", "https://www.govinfo.gov/content/pkg/DCPD-202600392/html/DCPD-202600392.htm"),
   // Dec 18, troop count and Blackwell remarks: https://trump-archive.com/item/a6cb5bcc-ffa5-499a-bad3-bb95a909c0f8
   // Dec 18, meeting with Lee and questions for Rubio: https://tommyxtopher.substack.com/p/trump-mar-a-lago-photo-ops-with-south
   // New Year's Eve auction: https://www.theartnewspaper.com/2026/01/02/sweet-jesustrump-auctions-off-a-christ-painting-made-in-ten-minutes
