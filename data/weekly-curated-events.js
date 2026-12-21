@@ -6,6 +6,37 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // Dec 20, the 17 names: https://www.trumpstruth.org/statuses/44018
+  // Massie and the impeachment votes: https://www.thedailybeast.com/trump-80-fires-off-unhinged-decree-for-all-of-eternity
+  // Dec 20, 2012 screenshot: https://www.trumpstruth.org/statuses/44011
+  // Dec 18, Crypto Rich repost: https://www.trumpstruth.org/statuses/43987
+  // April 8 coal remarks: https://www.presidency.ucsb.edu/documents/remarks-domestic-coal-production
+  // March 14 DOJ speech: https://www.govinfo.gov/content/pkg/DCPD-202500353/html/DCPD-202500353.htm
+  // March 12 Oval Office exchange: https://www.govinfo.gov/content/pkg/DCPD-202500348/pdf/DCPD-202500348.pdf
+  card("2026-12-20", "trump-graveyard-republicans", "Gives 17 Republicans their own headstones",
+    "His picture of 'THE TRUMP GRAVEYARD' featured Republicans who backed his impeachment or conviction. He made room for Thomas Massie, who did neither.", 5, "Grievance",
+    "The Daily Beast", "https://www.thedailybeast.com/trump-hurls-vile-insult-at-critic-who-has-terminal-cancer"),
+  card("2026-12-20", "romney-obama-voting-machine-screenshot", "Digs up his 2012 complaint about Romney votes",
+    "Fourteen years after Mitt Romney lost, he posted a screenshot of his own unfounded claim that voting machines switched Romney votes to Obama.", 4, "Election denial",
+    "International Business Times UK", "https://www.ibtimes.co.uk/trump-revives-2012-voting-machine-allegations-1840055"),
+  card("2026-12-20", "vance-hawley-socialist-agenda-clip", "Shares a clip accusing his VP of socialism",
+    "He shared a clip in which the host accused JD Vance and Josh Hawley of pushing 'a socialist agenda,' though perhaps not quite 'full Bernie Sanders.'", 4, "Off-script",
+    "Truth Social video via Trump's Truth", "https://www.trumpstruth.org/statuses/44016"),
+  card("2026-12-18", "military-recorded-midterms-repost", "Shares a claim the military recorded a 'steal'",
+    "He shared Crypto Rich's claim that the military had recorded 'the whole steal' of the midterms. Trump offered no evidence that anyone stole the election.", 4, "Election denial",
+    "Democracy Docket", "https://www.democracydocket.com/news-alerts/trump-teases-stunning-evidence-of-election-threats-from-white-house-taskforce-thats-yet-to-produce-credible-proof-of-any-fraud/"),
+  card("2025-04-08", "beautiful-clean-coal-word-rule", "Insists coal needs two adjectives",
+    "At the White House, he explained that he'd told his staff never to use the word 'coal' without putting 'beautiful clean' in front of it.", 3, "Off-script",
+    "Associated Press via Global News", "https://globalnews.ca/news/11122147/trump-coal-order-energy-pollution/"),
+  card("2025-04-08", "tariff-calls-republican-dinner", "Says trading partners are 'kissing my ass'",
+    "At a Republican dinner, he acted out the calls he said he got from countries facing his tariffs, right down to 'Please, please, sir, make a deal.'", 4, "Vanity",
+    "Reuters via MarketScreener", "https://www.marketscreener.com/news/latest/Trump-says-countries-are-kissing-my-ass-to-make-trade-deals-49576985/"),
+  card("2025-03-14", "justice-department-negative-coverage", "Puts a decimal point on his beef with CNN",
+    "He told the Justice Department that CNN and MSNBC's coverage of him was 97.6% negative and that what the networks did was illegal.", 4, "Grievance",
+    "TheWrap", "https://www.thewrap.com/donald-trump-threatens-to-jail-enemies-in-doj-speech/"),
+  card("2025-03-12", "vance-shamrock-socks-inflation", "Loses his train of thought over Vance's socks",
+    "Discussing inflation with Ireland's prime minister, he spotted JD Vance's shamrock socks and confessed he was 'trying to stay focused.'", 3, "Off-script",
+    "The Irish Times", "https://www.irishtimes.com/politics/2025/03/12/micheal-martin-donald-trump-meeting-live-updates-ireland-washington/"),
   // Dec 19, Reflecting Pool at 3:54 p.m. ET: https://www.trumpstruth.org/statuses/43994
   // Dec 19, arch at 3:55 p.m. ET: https://www.trumpstruth.org/statuses/43993
   // Reporting on the June, July and September fishing remarks: https://www.asiaone.com/world/scallops-in-sharks-out-why-trump-cant-stop-talking-about-water
