@@ -6,6 +6,36 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // Dec 21 roundtable, Schiff at 18:37, Dell at 19:31 and Uber at 21:49 and 25:51.
+  // Dec 20 report: https://www.investing.com/news/politics-news/trump-says-report-on-election-fraud-foreign-interference-submitted-on-time-5097033
+  // May 14 Air Force One pool report: https://www.presidency.ucsb.edu/documents/pool-reports-may-14-2025
+  card("2026-12-21", "ballroom-corinthian-column-photos", "Gives his ballroom columns a five-photo spread",
+    "He posted four construction photos in a minute, then saved 'Very exciting!' for the shot of a crane hoisting the top of a Corinthian column.", 3, "Vanity",
+    "The Daily Beast", "https://www.thedailybeast.com/trump-floods-truth-social-with-ballroom-porn"),
+  card("2026-12-21", "uber-secret-service-ride", "Jokes about trading the Secret Service for Uber",
+    "He gave himself an 'I did it' for pronouncing Uber CEO Dara Khosrowshahi's name, then joked he'd use Uber instead of the Secret Service.", 4, "Off-script",
+    "Mar-a-Lago roundtable transcript via Trump Archive", "https://trump-archive.com/item/a4f0f145-184b-41b5-895c-2ab3cc3130a8"),
+  card("2026-12-21", "dell-computer-sales-pitch", "Pitches Dell computers at a kids' savings event",
+    "After thanking Michael and Susan Dell for their $6.25 billion pledge to Trump Accounts, he told the crowd to 'go out and buy his computers.'", 4, "Off-script",
+    "Mar-a-Lago roundtable transcript via Trump Archive", "https://trump-archive.com/item/a4f0f145-184b-41b5-895c-2ab3cc3130a8"),
+  card("2026-12-21", "shifty-schiff-refusal", "Calls Schiff 'Shifty' while refusing to say it",
+    "Counting Adam Schiff among the unlikely fans of Trump Accounts, he announced, 'I'm not going to say Shifty Adam Schiff. I refuse to say it.'", 4, "Off-script",
+    "Mar-a-Lago roundtable transcript via Trump Archive", "https://trump-archive.com/item/a4f0f145-184b-41b5-895c-2ab3cc3130a8"),
+  card("2026-12-21", "trump-accounts-eyes-closed", "Rests his eyes during the Trump Accounts pitch",
+    "As his IRS chief explained the children's savings program at Mar-a-Lago, Trump repeatedly closed his eyes for several seconds at a stretch.", 3, "Off-script",
+    "The Daily Beast", "https://www.thedailybeast.com/donald-trump-sparks-fresh-alarm-with-televised-snooze"),
+  card("2026-12-21", "iran-hope-certificate", "Says Democrats gave Iran a 'Hope Certificate'",
+    "He said Iran was desperate to surrender or make a deal, then accused Senate Democrats of issuing it a 'Hope Certificate' by blocking a defense bill.", 4, "Off-script",
+    "The Daily Beast", "https://www.thedailybeast.com/fuming-trump-80-explodes-in-deranged-hope-certificate-meltdown"),
+  card("2026-12-20", "classified-election-report-verdict", "Praises a secret report, cries 'rigged'",
+    "He rated an election report 'highly accurate' but 'temporarily classified,' then declared U.S. elections rigged without showing evidence.", 4, "Election denial",
+    "Democracy Docket", "https://www.democracydocket.com/news-alerts/trump-posts-barrage-of-false-voting-claims-after-promising-election-fraud-report/"),
+  card("2025-05-14", "sharaa-first-impression", "Sizes up Syria's new leader as 'attractive'",
+    "On Air Force One, he described Syria's interim president Ahmed al-Sharaa as a 'young, attractive guy' before getting to the former rebel leader's 'very strong past.'", 3, "Off-script",
+    "NPR via OPB", "https://www.opb.org/article/2025/05/14/trump-meets-syrian-interim-president-after-lifting-sanctions/"),
+  card("2025-05-13", "saudi-prince-too-much", "Tells the Saudi crown prince 'I like you too much'",
+    "At an investment forum in Riyadh, he blamed American generosity on a soft spot for Mohammed bin Salman, telling the prince, 'That's why we give so much.'", 4, "Off-script",
+    "ABC News", "https://abcnews.com/amp/Politics/trump-heaps-praise-saudi-crown-prince-touts-economic/story?id=121758613"),
   // Dec 20, the 17 names: https://www.trumpstruth.org/statuses/44018
   // Massie and the impeachment votes: https://www.thedailybeast.com/trump-80-fires-off-unhinged-decree-for-all-of-eternity
   // Dec 20, 2012 screenshot: https://www.trumpstruth.org/statuses/44011
