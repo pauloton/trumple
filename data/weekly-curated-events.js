@@ -6,6 +6,33 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // Dec 22 handshake and military aid question: https://www.thedailybeast.com/donald-trump-greets-israels-gadi-eisenkot-with-disturbingly-odd-handshake
+  // Dec 22, Red Cross and Turkey remarks: https://trump-archive.com/item/521807ae-b290-421b-bfb6-b0a2afa7a2cb
+  // May 6, Carney and Trump: https://www.investing.com/news/economic-indicators/carney-says-canada-is-not-for-sale-trump-says-never-say-never-4025719
+  card("2026-12-22", "eisenkot-handshake-questions", "Takes press questions mid-handshake",
+    "He and Israeli Prime Minister Gadi Eisenkot changed grips, turned to face the cameras and held on while Trump fielded a question about military aid.", 4, "Off-script",
+    "Mediaite", "https://www.mediaite.com/politics/watch-trump-shares-awkward-34-second-handshake-with-new-israeli-pm-eisenkot/"),
+  card("2026-12-22", "erdogan-israel-by-association", "Counts his friends as Israel's friends",
+    "He conceded Israel and Turkey weren't all that close, then explained that Turkey's Erdoğan was 'on my side, and therefore he's on Israel's side.'", 4, "Off-script",
+    "The Times of Israel", "https://www.timesofisrael.com/liveblog_entry/trump-claims-turkeys-anti-israel-erdogan-is-on-my-side-and-therefore-hes-on-israels-side/"),
+  card("2026-12-22", "red-cross-donation-back", "Offers to donate a federal building to the feds",
+    "He said that if his library foundation bought Red Cross headquarters from the government, he'd donate it back when he left office.", 4, "Vanity",
+    "CNN via KESQ", "https://kesq.com/news/national-politics/cnn-us-politics/2026/12/22/trump-says-he-doesnt-know-if-admin-will-be-able-to-sell-red-cross-hq-after-deal-sparks-blowback/"),
+  card("2026-12-22", "greenland-zero-dollar-purchase", "Puts his Greenland purchase price at $0",
+    "In his rebuttal to The New York Times, he called Greenland 'effectively a purchase for ZERO Dollars' and said some people put its value at $10 trillion.", 5, "Vanity",
+    "TheWrap", "https://www.thewrap.com/media-platforms/journalism/trump-attacks-new-york-times-truth-social-iran-war/"),
+  card("2026-12-22", "eastwood-empty-chair-tribute", "Picks the empty chair for his Eastwood tribute",
+    "To remember Clint Eastwood, he reached back to the 2012 Republican convention for the scene where Eastwood interviewed an empty chair playing Barack Obama.", 3, "Off-script",
+    "Truth Social video via Trump's Truth", "https://www.trumpstruth.org/statuses/44063"),
+  card("2025-05-08", "martin-three-justice-jobs", "Drops his prosecutor pick, finds him three jobs",
+    "With Ed Martin short of Senate support, Trump lined up three Justice Department jobs for him, including pardon attorney and head of the 'Weaponization Working Group.'", 4, "Personnel",
+    "CBS News", "https://www.cbsnews.com/news/trump-ed-martin-us-attorney-nomination-withdrawn/"),
+  card("2025-05-08", "uk-deal-buy-stock-now", "Adds a stock tip to the U.K. trade announcement",
+    "From the Oval Office, he told Americans, 'You better go out and buy stock now,' predicting the country would go straight up like a rocket.", 3, "Off-script",
+    "CBS News", "https://www.cbsnews.com/news/stock-market-djia-us-uk-trade-deal-05-08-2025/"),
+  card("2025-05-06", "carney-never-say-never", "Tells Carney 'never say never' on buying Canada",
+    "Mark Carney put it in real estate terms for Trump, explaining that some places are never for sale and Canada was one of them.", 4, "Off-script",
+    "Global News", "https://globalnews.ca/news/11164575/carney-trump-white-house-meeting-washington-tariffs/"),
   // Dec 21 roundtable, Schiff at 18:37, Dell at 19:31 and Uber at 21:49 and 25:51.
   // Dec 20 report: https://www.investing.com/news/politics-news/trump-says-report-on-election-fraud-foreign-interference-submitted-on-time-5097033
   // May 14 Air Force One pool report: https://www.presidency.ucsb.edu/documents/pool-reports-may-14-2025
