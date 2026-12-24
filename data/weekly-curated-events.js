@@ -6,6 +6,44 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // Dec 23, Christmas truce: https://www.trumpstruth.org/statuses/44071
+  // Christmas duration: https://www.afp.com/en/ukraine-truce-starts-after-day-massive-russian-attacks
+  // Victory Day duration: https://www.investing.com/news/world-news/trump-announces-threeday-ceasefire-between-ukraine-and-russia-4673753
+  // Dec 22, original fundraising email: https://politicalemails.org/messages/2558810
+  // July 13, DAZN interview: https://www.democrats.senate.gov/newsroom/trump-transcripts/transcript-emily-austin-of-dazn-interviews-president-trump-at-a-fifa-match-71325
+  card("2026-12-23", "mar-a-lago-farm-grass", "Calls Mar-a-Lago a farm on account of the grass",
+    "With hay and two tractors laid on for the farm bill signing, he welcomed guests to Mar-a-Lago with 'It's a farm in a way. It's got grass.'", 4, "Off-script",
+    "Roll Call Factba.se via Trump Archive", "https://trump-archive.com/item/89b36ba9-73d0-40c8-9c80-427646f0f676"),
+  card("2026-12-23", "farm-bill-price-on-tv", "Gets the farm bill's price tag from TV",
+    "He said he'd just heard the $1.4 trillion figure on TV and joked he might have balked at the bill had he heard it a little sooner.", 4, "Off-script",
+    "Roll Call Factba.se via Trump Archive", "https://trump-archive.com/item/89b36ba9-73d0-40c8-9c80-427646f0f676"),
+  card("2026-12-23", "farm-bill-fertilizer-plea", "Promises farmers they'll beg for less fertilizer",
+    "He predicted a fertilizer glut and played the part of a farmer begging him to stop, right down to the 'Please, sir.'", 3, "Off-script",
+    "Roll Call Factba.se via Trump Archive", "https://trump-archive.com/item/89b36ba9-73d0-40c8-9c80-427646f0f676"),
+  card("2026-12-23", "farm-bill-three-landslides", "Finds a third landslide between fertilizer plugs",
+    "Between a boast about fertilizer prices and a pitch for U.S. production, he claimed three landslide wins for himself, counting the election he lost to Joe Biden.", 4, "Election denial",
+    "Roll Call Factba.se via Trump Archive", "https://trump-archive.com/item/89b36ba9-73d0-40c8-9c80-427646f0f676"),
+  card("2026-12-23", "farm-bill-next-signing", "Pencils himself in for the 2031 farm bill",
+    "Signing a five-year farm bill, he told the crowd he'd see them in five years to sign the next one, then joked, 'We'll run again.'", 5, "Off-script",
+    "The Daily Beast", "https://www.thedailybeast.com/fox-news-cuts-away-from-donald-trumps-rambling-mar-a-lago-speech"),
+  card("2026-12-23", "christmas-truce-holiday-record", "Ranks a two-day truce ahead of a three-day one",
+    "He called the 48-hour Christmas truce in Ukraine the war's longest holiday pause. In May he'd announced a three-day one for Victory Day.", 4, "Vanity",
+    "The Daily Beast", "https://www.thedailybeast.com/donald-trumps-russia-ukraine-christmas-truce-boast-contradicted-by-his-own-words"),
+  card("2026-12-23", "chip-market-journal-text", "Texts a chip market alert to the press at 2 a.m.",
+    "After the House voted 331 to 0 to curb chip exports, he texted The Wall Street Journal well before the opening bell to say 'The chip market is crashing!'", 4, "Off-script",
+    "International Business Times UK", "https://www.ibtimes.co.uk/trump-warns-china-chip-export-bill-trade-war-1840623"),
+  card("2026-12-22", "oval-office-graveyard-email", "His Oval Office night shift starts in Florida",
+    "An afternoon fundraising email in his name asked 'Asleep yet?' and put him on the 'graveyard shift' in the Oval Office while he was at Mar-a-Lago.", 4, "Fundraising",
+    "The Daily Beast", "https://www.thedailybeast.com/trump-80-caught-faking-late-night-in-the-oval-office"),
+  card("2025-07-15", "powell-oval-office-poll", "Polls House Republicans on firing the Fed chair",
+    "House Republicans had just stalled a crypto bill when he asked them in the Oval Office how they'd feel about him firing Jerome Powell.", 4, "Off-script",
+    "CBS News", "https://www.cbsnews.com/news/trump-asked-gop-lawmakers-if-he-should-fire-jerome-powell-sources/"),
+  card("2025-07-14", "melania-putin-call-recap", "Lets Melania fact-check his Putin calls",
+    "He told NATO chief Mark Rutte how he came home raving about a 'wonderful conversation' with Vladimir Putin and Melania pointed out another city had just been hit.", 4, "Off-script",
+    "The Guardian", "https://www.theguardian.com/us-news/2025/jul/15/ukrainians-hail-melania-trump-for-challenging-husbands-faith-in-putin"),
+  card("2025-07-13", "soccer-football-executive-order", "Warms to renaming soccer by executive order",
+    "When DAZN's Emily Austin suggested an executive order to make Americans call soccer 'football,' he laughed and replied, 'I think we could do that.'", 3, "Off-script",
+    "The Independent", "https://www.the-independent.com/tv/news/trump-football-soccer-chelsea-executive-order-joke-video-b2788467.html"),
   // Dec 22 handshake and military aid question: https://www.thedailybeast.com/donald-trump-greets-israels-gadi-eisenkot-with-disturbingly-odd-handshake
   // Dec 22, Red Cross and Turkey remarks: https://trump-archive.com/item/521807ae-b290-421b-bfb6-b0a2afa7a2cb
   // May 6, Carney and Trump: https://www.investing.com/news/economic-indicators/carney-says-canada-is-not-for-sale-trump-says-never-say-never-4025719
