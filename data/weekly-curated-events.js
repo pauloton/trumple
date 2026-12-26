@@ -6,6 +6,54 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // Dec 25, White House video: https://x.com/WhiteHouse/status/2136594041668001854
+  // Dec 25, original greeting and House claim: https://www.trumpstruth.org/statuses/44079
+  // 117th Congress: https://history.house.gov/Institution/Party-Divisions/Party-Divisions/
+  // Dec 24, repost of the August 2015 debate: https://www.trumpstruth.org/statuses/44075
+  // Dec 24, destroyer call: https://singjupost.com/trumps-christmas-eve-call-to-troops-iran-venezuela-space-force-and-press-qa-full-transcript/
+  // Dec 22, Venezuela claim: https://www.thedailybeast.com/trump-80-launches-unhinged-rant-trying-to-rewrite-history
+  // Dec 18, farm bill history: https://www.nal.usda.gov/collections/exhibits/houseag200th/list
+  // 1933: https://www.presidency.ucsb.edu/documents/statement-signing-the-farm-relief-bill
+  // 1938: https://www.presidency.ucsb.edu/documents/statement-signing-the-agricultural-adjustment-act-1938
+  card("2026-12-25", "christmas-trumprx-santa", "His White House sends Santa on a pharmacy run",
+    "In a White House video, a blond, clean-shaven Santa tucks six pill bottles labeled 'Trump Rx, $14.99' under the tree and gives a double thumbs-up.", 5, "Self-promotion",
+    "The Daily Beast", "https://www.thedailybeast.com/white-house-gets-roasted-over-weird-trump-santa-video"),
+  card("2026-12-25", "christmas-greeting-exclusions", "Adds an exception to his Christmas greeting",
+    "He got four words into 'MERRY CHRISTMAS TO EVERYONE' before adding 'except' and working his way from robbery to deportations.", 4, "Grievance",
+    "USA Today via AOL", "https://www.aol.com/articles/president-trump-focuses-crime-midterm-163613000.html"),
+  card("2026-12-25", "christmas-house-sweep", "Adds a 2020 House win to his Christmas tally",
+    "He claimed his party won both chambers of Congress every time he ran for president. His Christmas tally gave Republicans a House that Democrats kept in 2020.", 4, "Vanity",
+    "NBC News", "https://www.nbcmiami.com/news/national-international/trump-posts-christmas-message-focused-on-crime-immigration-and-midterm-elections/3904384/"),
+  card("2026-12-25", "christmas-dc-reservations", "Measures public safety in dinner reservations",
+    "To back up his Christmas claim that D.C. crime was down 90%, he pointed to how hard it was to get a table.", 3, "Vanity",
+    "The Daily Beast", "https://www.thedailybeast.com/trump-singles-out-sickos-in-christmas-day-tirade"),
+  card("2026-12-25", "festivus-christmas-repost", "Shares a Festivus countdown on Christmas Day",
+    "On Christmas afternoon he shared an 'America First Festivus' video counting down five grievances, starting with Hunter Biden's laptop.", 4, "Grievance",
+    "Trump’s Truth / archived video", "https://www.trumpstruth.org/statuses/44084"),
+  card("2026-12-24", "christmas-debate-boos", "Replays his own boos from 2015",
+    "His Christmas Eve throwback was the moment a GOP debate crowd booed him for refusing to promise he'd back the eventual nominee.", 4, "Spectacle",
+    "The Daily Beast", "https://www.thedailybeast.com/trump-80-posts-video-of-him-being-relentlessly-booed-on-stage"),
+  card("2026-12-24", "christmas-destroyer-missiles", "Offers a destroyer all the missiles it wants",
+    "Answering a sailor's request, he went from 'all the missiles you want' to 'some extra ones' in two sentences.", 4, "Off-script",
+    "CNN via KESQ", "https://kesq.com/news/national-politics/cnn-us-politics/2026/12/24/trumps-holiday-favorites-lee-greenwood-home-alone-2-and-curiously-church/"),
+  card("2026-12-23", "brian-mast-cabinet-seat", "Nominates Brian Mast to stay put",
+    "He said people thought Rep. Brian Mast could be 'secretary of anything,' then ruled out risking a House seat to find out.", 3, "Off-script",
+    "Roll Call Factba.se via Trump Archive", "https://trump-archive.com/item/89b36ba9-73d0-40c8-9c80-427646f0f676"),
+  card("2026-12-22", "venezuela-twentyfold-return", "Claims a twentyfold return on the Venezuela war",
+    "In a complaint about The New York Times, he said the war in Venezuela had paid for itself twenty times over and left out the arithmetic.", 4, "Vanity",
+    "Trump’s Truth / archived post", "https://www.trumpstruth.org/statuses/44039"),
+  card("2026-12-18", "reagan-farm-bill-pair", "Leaves FDR out of his farm bill history lesson",
+    "He told reporters only he and Ronald Reagan had managed two farm bills. Franklin Roosevelt signed his in 1933 and 1938.", 3, "Vanity",
+    "Roll Call Factba.se via Trump Archive", "https://trump-archive.com/item/794f395d-668e-460f-8220-298f57f1807c"),
+  card("2025-07-03", "iowa-democrats-hate", "Tells Iowa the feeling is mutual with Democrats",
+    "At Iowa's Salute to America, he thanked Republicans for passing his tax bill and saved a few words for Democrats, including 'I hate them too.'", 4, "Grievance",
+    "RealClearPolitics / rally video", "https://www.realclearpolitics.com/presidential/video/trump-democrats-hate-trump-i-hate-them-i-cannot-stand-them-because-i-really-believe-they-hate-our-country-2025-07-03"),
+  card("2025-07-01", "mamdani-ice-arrest", "Floats arresting Zohran Mamdani",
+    "Told the New York mayoral candidate wanted to stop masked ICE agents from deporting his neighbors, Trump replied, 'Well then, we'll have to arrest him.'", 5, "Retaliation",
+    "ABC News", "https://abcnews.com/Politics/trump-threatens-arrest-mamdani-nyc-ice/story?id=123382676"),
+  card("2025-06-30", "powell-handwritten-chart", "Sends the Fed a handwritten complaint",
+    "He sent the Fed a chart of interest rates around the world, with a note in his own hand blaming Jerome Powell for costing the U.S. a fortune.", 4, "Grievance",
+    "CNN via KESQ", "https://kesq.com/money/cnn-business-consumer/2025/06/30/trump-attacks-top-fed-officials-calling-for-ultra-low-interest-rates/"),
   // Dec 24, Christmas Eve calls and press questions: https://zenniereport.com/2026/12/24/white-house-press-pool-reports-2026-12-24/
   // McEntee remarks: https://apnews.com/article/3ab8e71b75a8093ef3158127dc5c51dc
   // Dec 19, task force extension: https://new.streetinsider.com/Reuters/Trump%2Bsays%2Bhe%2Bwants%2Bgroup%2Bprobing%2Balleged%2BChina%2Binterference%2Bto%2Bwork%2Blonger/27497819.html
