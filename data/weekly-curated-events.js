@@ -6,6 +6,36 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  card("2026-12-24", "serbia-plant-question", "Asks what Serbia has to do with a blast there",
+    "A reporter asked whether Russia was behind an explosion at a Serbian munitions plant. Trump wanted to know, 'What does Serbia have to do with it?'", 4, "Off-script",
+    "CNN via KESQ", "https://kesq.com/news/national-politics/cnn-us-politics/2026/12/24/trumps-holiday-favorites-lee-greenwood-home-alone-2-and-curiously-church/"),
+  card("2026-12-23", "lutnick-bounce-testimony", "Grades Lutnick’s testimony in stock points",
+    "Trump cited a 2,000-point stock market rise since Howard Lutnick testified as evidence that his commerce secretary couldn't have done too badly.", 3, "Off-script",
+    "Roll Call Factba.se via Trump Archive", "https://trump-archive.com/item/89b36ba9-73d0-40c8-9c80-427646f0f676"),
+  card("2026-12-22", "iran-oil-one-week", "Revises Iran's oil supply from none to a week",
+    "Briefing reporters alongside Israel's prime minister, he went from 'they have no oil' to 'they have another week of oil left' without pausing for a question.", 3, "Off-script",
+    "Roll Call Factba.se via Trump Archive", "https://trump-archive.com/item/521807ae-b290-421b-bfb6-b0a2afa7a2cb"),
+  card("2025-06-25", "spain-nato-trade-double", "Tells Spain it’ll pay double for a trade deal",
+    "He threatened to charge Spain double for balking at NATO's 5% spending target. The European Commission handles Spain's trade talks.", 4, "Retaliation",
+    "Reuters via Investing.com", "https://www.investing.com/news/world-news/trump-says-spain-will-pay-more-in-trade-deal-after-refusal-to-meet-nato-defense-spending-targets-4111033"),
+  card("2025-06-25", "bertrand-iran-report", "Wants CNN to fire Natasha Bertrand",
+    "After Bertrand reported on an early assessment of the Iran strikes, he prescribed a reprimand followed by dismissal 'like a dog.'", 4, "Retaliation",
+    "The Independent", "https://www.the-independent.com/news/world/americas/us-politics/trump-cnn-iran-assessment-reporter-fired-b2777038.html"),
+  card("2025-06-25", "netanyahu-trial-cancellation", "Wants Netanyahu's trial off the calendar",
+    "With Benjamin Netanyahu due back in court on Monday, Trump took to Truth Social to demand that Israel cancel the trial immediately or issue a pardon.", 4, "Interference",
+    "Reuters via Investing.com", "https://www.investing.com/news/world-news/trump-says-netanyahus-trial-should-be-canceled-4111562"),
+  card("2025-06-24", "rutte-praise-screenshots", "Publishes NATO’s private compliments",
+    "En route to NATO, he posted screenshots of Mark Rutte's message praising the Iran strikes and giving him credit for Europe's defense spending pledges.", 4, "Vanity",
+    "Global News", "https://globalnews.ca/news/11258839/nato-summit-trump-rutte-text-message-iran-defence-spending/"),
+  card("2025-06-24", "nato-article-five-definition", "Gives NATO’s Article 5 a vocabulary test",
+    "Asked aboard Air Force One if he stood by NATO's mutual defense pledge, he replied, 'Depends on your definition,' and assured the allies of his friendship.", 4, "Off-script",
+    "Global News", "https://globalnews.ca/news/11258839/nato-summit-trump-rutte-text-message-iran-defence-spending/"),
+  card("2025-06-23", "iran-qatar-early-notice", "Thanks Iran for the heads-up on a missile attack",
+    "He called Iran's strike on a U.S. air base in Qatar 'very weak' and thanked Tehran for letting him know it was coming.", 4, "Off-script",
+    "The Times of Israel", "https://www.timesofisrael.com/liveblog_entry/trump-mocks-very-weak-iran-retaliation-says-hell-urge-israel-to-proceed-to-peace/"),
+  card("2025-06-22", "iran-regime-miga", "Tries out MIGA for regime change in Iran",
+    "He asked why Iran shouldn't change regimes if its leaders couldn't 'MAKE IRAN GREAT AGAIN' and signed off with 'MIGA!!!'", 4, "Branding",
+    "Reuters via StreetInsider", "https://www.streetinsider.com/Reuters/Trump%2Basks%2Bwhy%2Bthere%2Bwould%2Bnot%2Bbe%2Bregime%2Bchange%2Bin%2BIran/24961048.html"),
   // Dec 25, White House video: https://x.com/WhiteHouse/status/2136594041668001854
   // Dec 25, original greeting and House claim: https://www.trumpstruth.org/statuses/44079
   // 117th Congress: https://history.house.gov/Institution/Party-Divisions/Party-Divisions/
