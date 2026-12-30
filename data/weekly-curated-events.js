@@ -6,6 +6,62 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // Panama exchange and summit context: https://www.washingtonpost.com/politics/2026/12/29/mar-a-lago-trump-hears-praise-latin-american-leaders/
+  // December 29 chart: https://www.trumpstruth.org/statuses/44118
+  // Truth API ruling: https://www.investing.com/news/economic-indicators/judge-says-paid-access-to-trumps-social-media-posts-likely-unconstitutional-5106722
+  // 1999 speech and follow-up repost: https://wflanews.iheart.com/featured/florida-news/content/2026-12-29-trumps-1999-miami-speech-on-cuba-resurfaces-amid-mar-a-lago-talks/
+  // https://www.trumpstruth.org/statuses/44124
+  // Alaska summit date: https://www.whitehouse.gov/gallery/president-donald-trump-meets-with-russian-president-vladimir-putin-at-joint-base-elmendorf-richardson-in-anchorage-alaska/
+  // March 5 tariff call: https://globalnews.ca/news/11066852/donald-trump-tariffs-canada-march-5/
+  // March 4 joint address: https://abc11.com/live-updates/trump-joint-session-of-congress-live-updates/15977198/entry/15978787/
+  card("2026-12-29", "panama-canal-dollar", "Congratulates Panama on its $1 canal deal",
+    "When Trump said Panama bought the canal for $1, President José Raúl Mulino cut in to correct him. Trump carried on congratulating him on the bargain.", 5, "Off-script",
+    "Mediaite", "https://www.mediaite.com/politics/trump/thats-not-true-panamanian-president-challenges-trump-over-canal-history-in-awkward-moment/"),
+  card("2026-12-29", "cuba-rally-chart", "Shares a 'Cuba Rally' forecast with no index",
+    "A day after announcing the Cuba strikes, he posted a chart suggesting a 15% stock market gain by June without naming the index it was tracking.", 5, "Self-promotion",
+    "CiberCuba", "https://en.cibercuba.com/noticias/2026-12-29-u1-e13-s27061-nid349573-trump-difunde-grafico-sugiere-subida-15-bolsa-tras"),
+  card("2026-12-29", "truth-api-ruling", "A judge questions Wall Street’s Trump preview",
+    "A judge said letting Wall Street pay $100,000 a month to read Trump’s official posts milliseconds before everyone else likely violated the Constitution.", 4, "Conflicts",
+    "CBS News", "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/"),
+  card("2026-12-29", "cuba-1999-replay", "Replays his Cuba speech, then posts the review",
+    "At 11:18 p.m. he shared his 1999 speech about turning down real estate deals in Cuba. At 11:19 he shared Roger Stone calling his words 'prophetic!'", 4, "Vanity",
+    "Trump’s Truth / archived video", "https://www.trumpstruth.org/statuses/44125"),
+  card("2026-12-29", "vietnam-speed", "Says he’d have wrapped up Vietnam in no time",
+    "At his Mar-a-Lago security summit, he put the Vietnam War at 21 years and said his team would have had it over 'very fast.'", 4, "Boasting",
+    "Roll Call Factba.se via Trump Archive", "https://trump-archive.com/item/943f977c-b4a5-4dee-b0e1-b7be65b9bc72"),
+  card("2026-12-29", "hollywood-no-movies", "Writes off the entire U.S. film industry",
+    "Pitching a bill to encourage filmmaking, he told visiting leaders at his security summit, 'We don’t make movies in this country anymore.'", 4, "Off-script",
+    "Roll Call Factba.se via Trump Archive", "https://trump-archive.com/item/943f977c-b4a5-4dee-b0e1-b7be65b9bc72"),
+  card("2026-12-29", "memphis-zero-crime", "Pencils in the end of crime in Memphis",
+    "After claiming crime in Memphis was down 75%, he set his sights on a 100% drop and gave himself pretty good odds of getting there.", 3, "Boasting",
+    "Roll Call Factba.se via Trump Archive", "https://trump-archive.com/item/943f977c-b4a5-4dee-b0e1-b7be65b9bc72"),
+  card("2026-12-29", "hegseth-48-minutes", "Clocks a Hegseth victory at 48 minutes",
+    "Naming Pete Hegseth the most underrated man in government, Trump credited him with winning an entire war in 48 minutes.", 4, "Boasting",
+    "Roll Call Factba.se via Trump Archive", "https://trump-archive.com/item/943f977c-b4a5-4dee-b0e1-b7be65b9bc72"),
+  card("2026-12-29", "cuba-sanity-test", "Adds a sanity test to his Cuba approval tally",
+    "He said almost everyone who heard about the Cuba strikes loved what he was doing, provided they were sane, rational and apolitical.", 4, "Vanity",
+    "Roll Call Factba.se via Trump Archive", "https://trump-archive.com/item/943f977c-b4a5-4dee-b0e1-b7be65b9bc72"),
+  card("2026-12-29", "kennedy-bay-of-pigs", "Gives JFK partial credit for the Bay of Pigs",
+    "Reviewing the Bay of Pigs invasion, he gave John F. Kennedy credit for being the only other president with the guts to try taking on Cuba.", 3, "Off-script",
+    "Roll Call Factba.se via Trump Archive", "https://trump-archive.com/item/943f977c-b4a5-4dee-b0e1-b7be65b9bc72"),
+  card("2026-12-29", "press-summit-marks", "Changes his tune on the press mid-summit",
+    "After calling the media his biggest problem, he wrapped up at Mar-a-Lago by thanking reporters for their accurate coverage.", 3, "Off-script",
+    "Roll Call Factba.se via Trump Archive", "https://trump-archive.com/item/943f977c-b4a5-4dee-b0e1-b7be65b9bc72"),
+  card("2026-12-28", "cuba-talked-too-much", "Adds talking too much to his Cuba grievances",
+    "Explaining the strikes on Havana, he measured the trip to Cuba in minutes by 'a reasonably fast jet' and complained that its leaders talked far too much.", 4, "Off-script",
+    "The Independent", "https://www.independent.co.uk/news/world/americas/us-politics/trump-press-conference-cuba-strikes-b3109188.html"),
+  card("2025-08-15", "putin-summit-urinals", "Counts ballroom urinals before meeting Putin",
+    "Before meeting Putin in Alaska, he told staff he wanted three toilets and four urinals in the ballroom’s men’s room and an extra sink in the women’s.", 5, "Vanity",
+    "The Washington Post", "https://www.washingtonpost.com/investigations/2026/12/28/speed-secrecy-subterfuge-how-trump-upended-washington-get-his-ballroom/"),
+  card("2025-03-06", "starliner-space-ride", "Floats tagging along on a space rescue",
+    "After promising Suni Williams and Butch Wilmore a ride home from the space station, he asked Fox’s Peter Doocy if he should come along.", 4, "Off-script",
+    "Fox News", "https://www.foxnews.com/politics/trump-sends-special-message-stranded-astronauts-jokes-go-along-rescue-we-love-you"),
+  card("2025-03-05", "trudeau-friendly-call", "Gives Trudeau a 'somewhat' friendly goodbye",
+    "After a tariff call he rated 'somewhat' friendly, Trump accused Justin Trudeau of using the dispute to stay in power and signed off with 'Good luck Justin!'", 4, "Grievance",
+    "Trump’s Truth / archived post", "https://www.trumpstruth.org/statuses/29955"),
+  card("2025-03-04", "warren-slow-clap", "Earns a slow clap from Elizabeth Warren",
+    "During his address to Congress, he revived his 'Pocahontas' taunt for Elizabeth Warren in the middle of a Ukraine discussion. She smiled and kept clapping.", 4, "Off-script",
+    "The Independent", "https://www.independent.co.uk/tv/news/elizabeth-warren-pocahontas-trump-congress-address-b2709152.html"),
   // Miami video, Dec 28: https://www.trumpstruth.org/statuses/44110
   // Florida's 2024 tally: https://www.presidency.ucsb.edu/sites/default/files/election-maps/2024/2024_fl.pdf#page=1
   // April deadline: https://www.investing.com/news/commodities-news/trump-says-tuesday-deadline-to-make-a-deal-with-iran-is-final-4598861
