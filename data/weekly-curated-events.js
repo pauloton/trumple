@@ -6,6 +6,42 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // Earlier golf announcement: https://trumpstruth.org/statuses/30202
+  // Kid Rock introduction: https://chriscillizza.substack.com/p/the-31-most-lines-from-donald-trumps
+  // Timing of the Loomer meeting: https://abcnews.com/Politics/national-security-council-staffers-fired-after-trump-met/story?id=120452752
+  card("2026-12-30", "putin-peace-combination", "Leaves Zelenskyy off his Ukraine peace list",
+    "After a call with Putin, he singled out Russia’s president and European leaders as a 'powerful combination' for peace in Ukraine. Zelenskyy didn’t get a mention.", 4, "Off-script",
+    "ABC News", "https://abcnews.com/amp/Politics/trump-touts-us-brokered-russia-ukraine-prisoner-swap/story?id=139236391"),
+  card("2026-12-29", "cuba-classified-photos", "Says the other Cuba photos are classified",
+    "Analysts questioned how much of a threat Cuba’s drones posed. Trump told visiting leaders the photos of the more sophisticated weapons were classified.", 4, "Off-script",
+    "The Daily Beast", "https://www.thedailybeast.com/trump-makes-up-crackpot-excuse-after-cuba-embarrassment"),
+  card("2026-12-29", "cities-ask-publicly", "Offers an instant subway fix, if asked publicly",
+    "Asked about weapons in Cuba, he said he could turn New York’s subway around instantly if the city asked in public. 'We like being appreciated.'", 4, "Vanity",
+    "Roll Call Factba.se via Trump Archive", "https://trump-archive.com/item/943f977c-b4a5-4dee-b0e1-b7be65b9bc72"),
+  card("2026-12-29", "cuba-dictator-pass", "Passes the Cuba question to Trinidad and Tobago",
+    "Asked if he wanted an end to dictators in Cuba, he said, 'Well, I don't know,' and handed the question to Prime Minister Kamla Persad-Bissessar.", 3, "Off-script",
+    "Roll Call Factba.se via Trump Archive", "https://trump-archive.com/item/943f977c-b4a5-4dee-b0e1-b7be65b9bc72"),
+  card("2026-12-24", "santa-parents-yes", "Supplies the right answer on the Santa hotline",
+    "While tracking Santa, he asked two brothers if they loved their parents, then helpfully warned them they’d be in big trouble with any answer but yes.", 3, "Off-script",
+    "The Hill via AOL", "https://www.aol.com/articles/trump-first-lady-field-norad-225659000.html"),
+  card("2025-04-05", "senior-golf-semifinal", "Earns a White House bulletin for round two",
+    "Three weeks after calling a club title 'probably my last,' he won a second-round match in a seniors tournament. The White House issued a progress report.", 3, "Vanity",
+    "Fox News", "https://www.foxnews.com/sports/trump-advances-championship-round-senior-club-golf-tournament"),
+  card("2025-04-04", "crash-on-purpose", "Shares a theory that the crash was the plan",
+    "He shared a video claiming he was tanking stocks on purpose to lower interest rates. It even supplied a glowing review from Warren Buffett that Buffett never gave.", 5, "Off-script",
+    "Latin Times", "https://www.latintimes.com/trump-boosts-claim-that-hes-crashing-stock-market-purpose-days-after-announcing-tariff-plan-579977"),
+  card("2025-04-03", "selloff-operation", "Compares the stock selloff to surgery",
+    "Asked how things were going as stocks sank after his tariff announcement, he said 'very well' and likened the whole business to operating on a patient.", 4, "Off-script",
+    "ABC News", "https://abcnews.com/amp/Politics/trust-president-trump-white-house-defending-tariffs-amid/story?id=120449641"),
+  card("2025-04-02", "loomer-loyalty-briefing", "Takes a loyalty briefing from Laura Loomer",
+    "Before his tariff unveiling, he sat down with Laura Loomer in the Oval Office to hear which national security aides she thought fell short on loyalty.", 4, "Loyalty",
+    "CBS News", "https://www.cbsnews.com/news/top-national-security-council-staffers-purged-trump/"),
+  card("2025-03-31", "kid-rock-bob", "Introduces the Oval Office press to Bob",
+    "At a signing for an order on ticket scalping, he introduced Kid Rock, in a bedazzled flag suit and straw fedora, as 'sometimes referred to as Bob.'", 3, "Off-script",
+    "The Independent", "https://www.the-independent.com/news/kid-rock-white-house-donald-trump-ticketmaster-pam-bondi-b2724935.html"),
+  card("2025-03-30", "putin-zelenskyy-credibility", "Tells NBC he’s 'pissed off' at Putin",
+    "In an early Sunday call to NBC, he took issue with Putin questioning Zelenskyy’s credibility and threatened to slap tariffs on buyers of Russian oil.", 4, "Off-script",
+    "Reuters", "https://www.investing.com/news/commodities-news/trump-threatens-secondary-tariffs-on-russian-oil-if-unable-to-make-a-deal-on-ukraine-3956210?ampMode=1"),
   // Panama exchange and summit context: https://www.washingtonpost.com/politics/2026/12/29/mar-a-lago-trump-hears-praise-latin-american-leaders/
   // December 29 chart: https://www.trumpstruth.org/statuses/44118
   // Truth API ruling: https://www.investing.com/news/economic-indicators/judge-says-paid-access-to-trumps-social-media-posts-likely-unconstitutional-5106722
