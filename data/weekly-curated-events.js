@@ -6,6 +6,48 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // New Year’s Eve pool report: https://pool.pp.tools/reports/10960
+  // December 27 nuclear post: https://www.trumpstruth.org/statuses/44089
+  // Oval Office exchange with CNN: https://www.realclearpolitics.com/video/2025/04/14/trump_bukele_cabinet_members_take_turns_mocking_cnn_reporter_for_asking_about_kilmar_abrego_garcia.html
+  card("2026-12-31", "don-jr-tax-credit", "Recalls a tax break in Don Jr.’s birthday toast",
+    "At Mar-a-Lago, he celebrated Don Jr.’s 49th by recalling the tax credit he said he’d have missed if his son had arrived two hours later.", 5, "Vanity",
+    "The Daily Beast", "https://www.thedailybeast.com/trump-celebrates-don-jrs-birthday-by-congratulating-himself"),
+  card("2026-12-31", "ballroom-runner-up", "Awards his own ballroom second place",
+    "Pointing to the entrance at Mar-a-Lago, he ranked it the world’s second most beautiful ballroom and left reporters to guess which one came first.", 5, "Vanity",
+    "Daily Mail via KioskNews", "https://kiosknews.app/article/454a7852a07829e2"),
+  card("2026-12-31", "ymca-finger-guns", "Sits out the finger guns at his own party",
+    "The band taught his New Year’s Eve guests a finger-gun routine to 'Y.M.C.A.' while Trump stayed seated and contributed a slight bob of the head.", 3, "Off-script",
+    "The Daily Beast", "https://www.thedailybeast.com/donald-trump-sits-out-finger-gun-dance-frenzy-to-his-own-maga-anthem"),
+  card("2026-12-31", "iran-red-carpet", "Gives Iran a red carpet scolding",
+    "Asked on his way into the party about new strikes on Iran, he said he wouldn’t tell, ruled out anything imminent and worked in 'misbehaving' three times.", 4, "Off-script",
+    "Mediaite", "https://www.mediaite.com/media/news/watch-trump-tells-reporters-at-mar-a-lago-nye-bash-iran-is-misbehaving-but-wont-say-if-strikes-are-imminent/"),
+  card("2026-12-31", "potomac-no-witnesses", "Wins the golf vote, loses the room",
+    "Of the 150-plus people who spoke at the hearing, nobody backed his East Potomac golf makeover. The planning commission approved it 7 to 4.", 4, "Vanity",
+    "Associated Press", "https://apnews.com/article/trump-arch-congress-capital-planning-983b58e2c0804322a55a67d811a949cb"),
+  card("2026-12-31", "zeldin-double-duty", "Gives the EPA chief a second desk at the UN",
+    "He named Lee Zeldin acting UN ambassador without taking the EPA off his hands. The last ambassador had just landed a job as Trump’s press secretary.", 3, "Off-script",
+    "Reuters", "https://www.investing.com/news/politics-news/trump-announces-lee-zeldin-as-acting-us-ambassador-to-the-un-5109164"),
+  card("2026-12-31", "communist-control-act", "Goes back to 1954 for his Cuba crackdown",
+    "He put the Justice Department to work finding people and groups with ties to Cuba’s government who might run afoul of the long-dormant Communist Control Act.", 4, "Off-script",
+    "Axios", "https://www.axios.com/2026/12/31/trump-cuba-communist-control-act-red-scare"),
+  card("2026-12-31", "war-video-chart", "Calls Iran a war and an excursion in one post",
+    "Denying he got graphic footage of military strikes, he declared victory in two wars and attached a chart that listed one of them as the 'Iran Excursion.'", 4, "Off-script",
+    "Trump’s Truth", "https://www.trumpstruth.org/statuses/44134"),
+  card("2026-12-27", "iran-stronger-question", "Puzzles over Iran’s nuclear comeback claim",
+    "He’d called Iran’s nuclear program obliterated. When Tehran claimed it was stronger than before, he asked his Truth Social followers, 'What is that all about?'", 4, "Off-script",
+    "Newsweek via AOL", "https://www.aol.com/articles/trump-responds-iran-claims-nuclear-222533000.html"),
+  card("2025-04-18", "covid-lab-leak-photo", "Puts himself between 'Lab' and 'Leak'",
+    "His White House swapped the COVID.gov guide to tests and treatment for a page promoting the lab leak theory, with Trump striding through the headline.", 4, "Vanity",
+    "The Washington Post", "https://www.washingtonpost.com/politics/2025/04/18/covid-website-replaced-lab-leak-pandemic-origin/"),
+  card("2025-04-17", "powell-termination", "Can’t wait to see the back of the Fed chair",
+    "A day after Jerome Powell defended the Fed’s independence, Trump demanded lower rates and said Powell’s termination 'cannot come fast enough.'", 4, "Off-script",
+    "Reuters", "https://www.investing.com/news/economy-news/trump-threatens-to-try-and-fire-fed-chief-powell-3991087"),
+  card("2025-04-14", "collins-introduction", "Gives CNN a ratings review before the question",
+    "With El Salvador’s president beside him, he called on Kaitlan Collins as a 'very low-rated anchor' and later told his guest, 'It’s only CNN.'", 3, "Off-script",
+    "The American Presidency Project", "https://www.presidency.ucsb.edu/documents/remarks-prior-meeting-with-president-nayib-armando-bukele-ortez-el-salvador-and-exchange"),
+  card("2025-04-13", "sixty-minutes-fines", "Wants maximum fines for CBS over '60 Minutes'",
+    "After '60 Minutes' covered Ukraine and Greenland, he called for CBS to lose its license and asked the FCC for 'maximum fines and punishment.'", 4, "Off-script",
+    "Fox News", "https://www.foxnews.com/media/trump-lashes-out-cbs-60-minutes-says-should-pay-big-price"),
   // Earlier golf announcement: https://trumpstruth.org/statuses/30202
   // Kid Rock introduction: https://chriscillizza.substack.com/p/the-31-most-lines-from-donald-trumps
   // Timing of the Loomer meeting: https://abcnews.com/Politics/national-security-council-staffers-fired-after-trump-met/story?id=120452752
