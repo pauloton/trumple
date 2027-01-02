@@ -6,6 +6,53 @@ const card = (date, slug, title, hint, significance, category, name, url) => ({
 });
 
 export const WEEKLY_CURATED_EVENTS = [
+  // New Year’s Eve remarks: https://www.timesofisrael.com/liveblog_entry/trump-says-nothing-imminent-planned-against-iran-even-though-its-misbehaving/
+  // USS Cole investigation: https://www.fbi.gov/history/cases-and-criminals/uss-cole-bombing
+  // January praise: https://www.trumpstruth.org/statuses/44141
+  // October praise: https://www.presidency.ucsb.edu/documents/truth-social-posts-october-29-2026
+  // Hat sale date: https://leadstories.com/hoax-alert/2025/04/fact-check-trump-2028-hat.html
+  card("2027-01-01", "iran-after-nothing-imminent", "Strikes Iran a day after 'nothing imminent'",
+    "On his way into his New Year’s Eve party, he told reporters there was 'nothing imminent' on Iran. The next evening, he announced a fresh round of U.S. strikes.", 5, "Foreign policy",
+    "Reuters", "https://www.investing.com/news/world-news/trump-says-us-struck-iran-in-missile-aerial-and-drone-attack-5109724"),
+  card("2027-01-01", "cole-iran-list", "Adds the USS Cole to his case against Iran",
+    "In his statement justifying fresh strikes on Iran, he included the USS Cole bombing. Fox’s Jennifer Griffin pointed out that al-Qaeda carried it out.", 4, "Off-script",
+    "The Daily Beast", "https://www.thedailybeast.com/fox-reporter-jennifer-griffin-brutally-fact-checks-trumps-crazy-war-claims"),
+  card("2027-01-01", "irving-q-schwartz", "Quotes a rave review from Irving Q. Schwartz",
+    "Sharing a post on oil reserves, he quoted Irving Q. Schwartz predicting Trump’s place in the history books. In October he’d quoted an Irving C. Schwartz.", 5, "Vanity",
+    "Mediaite", "https://www.mediaite.com/politics/trump/trump-cites-mysterious-and-possibly-fictional-person-to-praise-himself-great-job/"),
+  card("2027-01-01", "rock-and-roll-congress", "Gives his New Year pep talk an escape clause",
+    "He declared America ready to 'rock and roll' and predicted broken records if both parties united. If they didn’t, he added, 'the World will go on.'", 3, "Off-script",
+    "The Independent", "https://www.the-independent.com/news/world/americas/us-politics/trump-new-year-message-rock-and-roll-b3111147.html"),
+  card("2026-12-31", "winning-court-photo", "His 'winning' photo comes from his trial",
+    "His White House paired 'winning like never before' with a photo from Trump’s Manhattan criminal trial, where the jury found him guilty on all 34 counts.", 5, "Vanity",
+    "The Daily Beast", "https://www.thedailybeast.com/white-houses-trump-brag-backfires-spectacularly"),
+  card("2026-12-31", "locked-and-loaded-copy", "Claims dibs on 'locked and loaded'",
+    "When Iran’s foreign minister said his forces were 'locked and loaded,' Trump told reporters on the red carpet that Tehran had copied his phrase.", 4, "Off-script",
+    "NewsNation via AOL", "https://www.aol.com/articles/trump-newsnation-iran-misbehaving-options-034121000.html"),
+  card("2026-12-31", "meltdown-invitational", "His team gives golf critics a mock tournament",
+    "His Interior Department cut a 91-second video mocking people who spoke against his D.C. golf project and billed it as the '2026 Liberal Meltdown Invitational.'", 4, "Off-script",
+    "The Daily Beast", "https://www.thedailybeast.com/donald-trump-goons-new-years-eve-stunt-backfires-spectacularly"),
+  card("2026-12-27", "somalia-transfers", "Casts money sent home to Somalia as a threat",
+    "He announced plans to ban transfers to Somalia, claiming without evidence in his post that the money routinely went to criminals and terrorists.", 4, "Immigration",
+    "Associated Press", "https://apnews.com/article/somalia-us-trump-remittances-ban-555601483c7cddf8cc8d742a45481e1d"),
+  card("2026-10-29", "netanyahu-stalemate", "Takes credit for a possible Israeli stalemate",
+    "He quoted Irving C. Schwartz crediting Trump’s endorsement with rescuing Netanyahu from defeat and delivering a possible 'come-from-behind stalemate.'", 4, "Vanity",
+    "Hindustan Times", "https://www.hindustantimes.com/world-news/us-news/donald-trump-claims-endorsement-could-result-in-benjamin-netanyahu-winning-israel-elections-exit-polls-indicate-tight-race-cites-irving-c-schwartz-101793175746450.html"),
+  card("2025-04-24", "china-meetings-denied", "Reports a trade meeting Beijing denies",
+    "Beijing said there were no trade negotiations with Washington. Trump got more specific, telling reporters the two sides had met that very morning.", 4, "Off-script",
+    "The Guardian", "https://www.theguardian.com/business/2025/apr/24/us-china-trade-talks-tariffs-donald-trump"),
+  card("2025-04-24", "third-term-price-tag", "His company puts a $50 price on a third term",
+    "The Trump Organization started selling red 'Trump 2028' hats for $50 apiece, with Eric Trump modeling one for his dad’s political team.", 4, "Vanity",
+    "CBS News", "https://www.cbsnews.com/news/trump-2028-hats-on-sale-trump-org-online-store-third-term/"),
+  card("2025-04-22", "powell-not-firing", "Says he’ll keep the Fed’s 'major loser'",
+    "A day after calling Jerome Powell a 'major loser' and five days after calling for his swift exit, he said he had 'no intention of firing' the Fed chair.", 4, "Off-script",
+    "CBS News", "https://www.cbsnews.com/news/trump-says-no-intention-of-firing-fed-chief-jerome-powell/"),
+  card("2025-04-21", "bunny-escort", "Declines an escort from the Easter Bunny",
+    "With the Easter Bunny at his side, he recalled how the bunny once steered Joe Biden away and assured the egg roll crowd, 'He’s not taking Trump out.'", 4, "Off-script",
+    "Fox News", "https://www.foxnews.com/travel/president-trump-first-lady-melania-trump-hold-white-house-egg-roll-easter-special"),
+  card("2025-04-20", "easter-autopen", "Sends Easter wishes to Biden’s autopen operator",
+    "He wished a happy Easter to his political foes, the judges he called weak and whoever ran Biden’s autopen, a person he dubbed 'perhaps our REAL President!'", 4, "Off-script",
+    "Trump’s Truth", "https://www.trumpstruth.org/statuses/30707"),
   // New Year’s Eve pool report: https://pool.pp.tools/reports/10960
   // December 27 nuclear post: https://www.trumpstruth.org/statuses/44089
   // Oval Office exchange with CNN: https://www.realclearpolitics.com/video/2025/04/14/trump_bukele_cabinet_members_take_turns_mocking_cnn_reporter_for_asking_about_kilmar_abrego_garcia.html
